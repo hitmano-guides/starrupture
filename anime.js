@@ -10,7 +10,7 @@
   }
   var tete = q(".tete");
   if (tete) {
-    var majTete = function () { B.classList.toggle("defile", window.scrollY > 8); };
+    var majTete = function () { var y = window.scrollY; if (y > 80) B.classList.add("defile"); else if (y < 4) B.classList.remove("defile"); };
     majTete(); window.addEventListener("scroll", majTete, { passive: true });
   }
   if (reduit) return;
