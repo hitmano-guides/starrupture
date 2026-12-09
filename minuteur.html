@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minuteur de Rupture · Guides StarRupture</title>
+<link rel="stylesheet" href="commun.css">
+<link rel="stylesheet" href="style-a.css">
+<link rel="icon" type="image/png" href="images/embleme.png">
+<link rel="canonical" href="https://guide.starrupture.xperium.be/minuteur.html">
+</head>
+<body class="style-a">
+
+<header class="tete">
+  <a class="marque" href="index.html"><img class="emb-img" src="images/embleme.png" alt="Emblème des Guides StarRupture : une étoile fendue au-dessus d'une petite base" width="52" height="52"><span class="marque-nom">Guides <b>StarRupture</b></span></a>
+  <nav class="menu"><a href="index.html">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html" aria-current="page">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a><a class="bt-contact" href="a-propos.html#contact">Nous contacter</a></nav>
+</header>
+
+<section class="tete-page">
+  <p class="sur">Guides StarRupture · Minuteur de Rupture</p>
+  <h1 class="titre-page">Minuteur de Rupture</h1>
+  <p class="chapo">La Rupture tourne à son propre rythme dans chaque partie. Cale ce minuteur une fois sur la tienne : il compte ensuite tout seul et te prévient avant la vague.</p>
+  <p class="version">Valable pour : Update 3 (19/11/2026)</p>
+</section>
+
+<section class="bloc minuteur" id="minuteur" aria-live="polite">
+  <p class="honnete">Ce minuteur ne lit pas ton jeu. Cale-le une fois, il compte ensuite tout seul. Si tu mets le jeu en pause, appuie sur Pause ici aussi.</p>
+  <div class="m-equipe" id="m-equipe" hidden>
+    <p><b>Lien d'équipe reçu.</b> Ton équipe a partagé l'heure de sa prochaine alerte.</p>
+    <button type="button" class="bt bt-plein" id="m-equipe-oui">Utiliser le minuteur de mon équipe</button>
+  </div>
+  <div class="m-ecran">
+    <div class="m-temps">
+      <p class="m-chiffre" id="m-chiffre">--:--</p>
+      <p class="m-quoi" id="m-quoi">pas encore calé sur ta partie</p>
+    </div>
+    <div class="m-etat">
+      <p class="m-phase" id="m-phase">Pas réglé</p>
+      <p class="m-conseil" id="m-conseil">Choisis une des trois façons ci-dessous : 10 secondes suffisent.</p>
+    </div>
+  </div>
+  <ol class="frise-phases" id="frise-phases" aria-label="Les 9 phases du cycle"></ol>
+  <p class="frise-legende"><b>En rouge, au début :</b> alerte, éruption, vague de feu, chaleur extrême, brûlure, refroidissement (environ 3 min 30 en tout).</p>
+  <p class="m-message" id="m-message" role="status"></p>
+
+  <div class="m-caler">
+    <div class="m-facon">
+      <h3><span class="num">1</span>La vague vient de frapper</h3>
+      <p>Le plus simple : appuie au moment où la vague de feu touche la surface.</p>
+      <button type="button" class="bt bt-plein" id="m-vague">La vague vient de frapper</button>
+    </div>
+    <div class="m-facon">
+      <h3><span class="num">2</span>Ça vient de commencer</h3>
+      <p>Tu sais dans quelle phase tu es ? Appuie quand elle commence.</p>
+      <ul class="m-phases-boutons" id="m-phases-boutons"></ul>
+    </div>
+    <div class="m-facon">
+      <h3><span class="num">3</span>Il reste…</h3>
+      <p>Tu connais le temps qui reste avant la prochaine alerte (par exemple grâce à un mod) ? Tape-le.</p>
+      <form class="m-reste-form" id="m-reste-form"><label for="m-reste">mm:ss</label><input id="m-reste" inputmode="numeric" placeholder="38:42" autocomplete="off"><button type="submit" class="bt bt-vide">Caler</button></form>
+    </div>
+  </div>
+
+  <div class="m-reglages">
+    <fieldset><legend>Fréquence de ma partie</legend>
+      <label><input type="radio" name="m-freq" value="rare"> Rare</label>
+      <label><input type="radio" name="m-freq" value="normal" checked> Normal</label>
+      <label><input type="radio" name="m-freq" value="souvent"> Souvent</label>
+    </fieldset>
+    <fieldset><legend>Me prévenir avant l'alerte</legend>
+      <label><input type="radio" name="m-prev" value="1"> 1 min</label>
+      <label><input type="radio" name="m-prev" value="2" checked> 2 min</label>
+      <label><input type="radio" name="m-prev" value="5"> 5 min</label>
+      <label><input type="radio" name="m-prev" value="10"> 10 min</label>
+      <label class="m-son"><input type="checkbox" id="m-son" checked> petit son</label>
+    </fieldset>
+    <div class="m-actions">
+      <button type="button" class="bt-petit" id="m-mesurer">Mesurer mon cycle</button>
+      <button type="button" class="bt-petit" id="m-pause">Pause</button>
+      <button type="button" class="bt-petit" id="m-lien">Lien pour mon équipe</button>
+      <button type="button" class="bt-petit" id="m-notif">Notification Windows</button>
+      <button type="button" class="bt-petit bt-discret" id="m-effacer">Tout effacer</button>
+    </div>
+  </div>
+  <p class="note-bas"><b>Mesurer mon cycle :</b> appuie quand une vague de feu frappe, puis à la vague suivante. Le minuteur apprend la vraie durée de TA partie, même en Rare ou en Souvent. Tout reste dans ton navigateur : pas de cookie, pas de compte, rien n'est envoyé. Le lien d'équipe ne contient que l'heure de la prochaine alerte.</p>
+</section>
+
+<section class="bloc phases">
+  <h2>Le cycle, phase par phase</h2>
+  <table class="tableau">
+    <thead><tr><th>Phase</th><th>Durée</th><th>Ce qu'il faut faire</th></tr></thead>
+    <tbody><tr><td>Alerte</td><td class="mono">1 min 58 s</td><td>Rentre à l'abri, vite !</td></tr><tr><td>Éruption</td><td class="mono">≈ 2 s</td><td>La vague arrive dans quelques secondes.</td></tr><tr><td>Vague de feu</td><td class="mono">10 s</td><td>Reste dans ton abri.</td></tr><tr><td>Chaleur extrême</td><td class="mono">20 s</td><td>Reste à couvert.</td></tr><tr><td>Brûlure</td><td class="mono">30 s</td><td>Le sol brûle encore : attends.</td></tr><tr><td>Refroidissement</td><td class="mono">30 s</td><td>La chaleur retombe : prépare ta sortie.</td></tr><tr><td>Planète brûlée</td><td class="mono">10 min</td><td>Tu peux sortir : sol nu, c'est le moment des grottes et de l'Ignitium.</td></tr><tr><td>Repousse</td><td class="mono">2 min 15 s</td><td>La nature revient.</td></tr><tr><td>Calme</td><td class="mono">40 min</td><td>Sans danger : explore et construis.</td></tr></tbody>
+    <tfoot><tr><td>Cycle entier</td><td class="mono">≈ 55 min 45 s</td><td>De l'alerte à l'alerte suivante.</td></tr></tfoot>
+  </table>
+  <p class="note-bas">Durées mesurées par la communauté — Update 3, réglage Normal — <span class="av">à vérifier en jeu</span>. Le studio n'a publié aucun chiffre. Pour Rare et Souvent, utilise « Mesurer mon cycle ».</p>
+  <div class="encart">
+    <h3>Un minuteur exact, dans le jeu ?</h3>
+    <p>Des mods pour PC (par exemple « RuptureTimer ») affichent le vrai minuteur dans le jeu. C'est une simple information : ce site ne conseille pas de les installer.</p>
+  </div>
+  <p class="boutons"><a class="bt bt-vide" href="guides.html">Le guide « La Rupture expliquée » (prévu)</a></p>
+</section>
+
+<footer class="pied">
+  <p>Site de fans, non officiel. StarRupture est un jeu du studio Creepy Jar. Aucune capture du jeu sur ce site. <a href="a-propos.html">À propos du site</a></p>
+  <p class="petit">Adresse prévue : guide.starrupture.xperium.be · pas encore en ligne</p>
+</footer>
+<script src="minuteur.js" defer></script>
+<script src="anime.js" defer></script>
+<script src="compteur.js" defer></script>
+</body>
+</html>

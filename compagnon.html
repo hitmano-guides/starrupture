@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compagnon de partie · Guides StarRupture</title>
+<link rel="stylesheet" href="commun.css">
+<link rel="stylesheet" href="style-a.css">
+<link rel="icon" type="image/png" href="images/embleme.png">
+<link rel="canonical" href="https://guide.starrupture.xperium.be/compagnon.html">
+</head>
+<body class="style-a">
+
+<header class="tete">
+  <a class="marque" href="index.html"><img class="emb-img" src="images/embleme.png" alt="Emblème des Guides StarRupture : une étoile fendue au-dessus d'une petite base" width="52" height="52"><span class="marque-nom">Guides <b>StarRupture</b></span></a>
+  <nav class="menu"><a href="index.html">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html" aria-current="page">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a><a class="bt-contact" href="a-propos.html#contact">Nous contacter</a></nav>
+</header>
+
+<section class="tete-page">
+  <p class="sur">Guides StarRupture · Compagnon de partie</p>
+  <h1 class="titre-page">Compagnon de partie</h1>
+  <p class="chapo">Le site qui joue avec toi : le temps avant la Rupture et l'étape du moment, en gros, dans une petite fenêtre posée au-dessus du jeu. Barre d'espace pour avancer.</p>
+  <p class="version">Valable pour : Update 3 (19/11/2026)</p>
+</section>
+
+<section class="bloc compagnon-page">
+  <p class="honnete">Ce compagnon ne lit pas ton jeu. Il reprend le minuteur que tu as calé sur ta partie, et les gestes que tu as choisis. Rien n'est envoyé : tout reste dans ton navigateur.</p>
+  <div class="cp-mise">
+    <div id="cp-place">
+      <div id="compagnon" class="compagnon" aria-label="Compagnon de partie">
+        <div class="cp-minuteur" id="cp-minuteur">
+          <span class="cp-titre">Prochaine Rupture</span>
+          <span class="cp-chiffre vide" id="cp-chiffre">--:--</span>
+          <span class="cp-phase" id="cp-phase" hidden></span>
+          <p class="cp-conseil" id="cp-conseil">Pas réglé · à régler selon ta partie</p>
+          <p class="cp-caler" id="cp-caler"><button type="button" class="bt bt-plein bt-petit" id="cp-vague">La vague vient de frapper</button> <a href="minuteur.html">Régler en détail</a></p>
+        </div>
+        <div class="cp-recette" id="cp-recette">
+          <p class="cp-titre"><span id="cp-quoi">Mode recette</span> <span class="verif" id="cp-ex" hidden>◇ à vérifier en jeu</span></p>
+          <p class="cp-num" id="cp-num"></p>
+          <p class="cp-action" id="cp-action" aria-live="polite"></p>
+          <ol class="cp-points" id="cp-points" aria-hidden="true"></ol>
+          <p class="cp-nav"><button type="button" class="bt bt-vide bt-petit" id="cp-avant">← Avant</button><button type="button" class="bt bt-plein bt-petit" id="cp-suivant">Suivant →</button></p>
+          <p class="cp-aide">Espace ou → : étape suivante · ← : revenir</p>
+        </div>
+        <p class="cp-bas"><button type="button" class="bt bt-vide bt-petit" id="cp-voix" aria-pressed="false">Voix : coupée</button></p>
+      </div>
+    </div>
+    <div class="cp-reglages">
+      <h2>Le préparer</h2>
+      <label class="cp-label" for="cp-choix">Les gestes à suivre</label>
+      <select id="cp-choix"></select>
+      <p class="cp-note">Les mêmes cartes que « Là, ma base… » sur l'accueil. Celles marquées <span class="verif">◇ à vérifier en jeu</span> sont à écrire et vérifier en jeu.</p>
+      <h2>Le poser au-dessus du jeu</h2>
+      <p><button type="button" class="bt bt-plein" id="cp-epingler">Épingler par-dessus le jeu</button></p>
+      <p class="cp-note" id="cp-etat">Mets le jeu en « fenêtre sans bordure », puis place la petite fenêtre dans un coin. En plein écran exclusif, le jeu la cache : active alors la voix.</p>
+      <h2>La voix</h2>
+      <p class="cp-note">Coupée au départ. Active, elle annonce l'alerte 2 minutes avant, puis chaque phase de la Rupture, avec une voix française de l'ordinateur. Rien ne sort sur Internet.</p>
+    </div>
+  </div>
+  <figure class="img-vraie cp-img" style="aspect-ratio:1672/941"><img src="images/compagnon-ecran.jpg" alt="Le compagnon posé dans un coin de l'écran de jeu (illustration)" width="1672" height="941" loading="lazy" decoding="async"></figure>
+</section>
+
+<footer class="pied">
+  <p>Site de fans, non officiel. StarRupture est un jeu du studio Creepy Jar. Aucune capture du jeu sur ce site. <a href="a-propos.html">À propos du site</a></p>
+  <p class="petit">Adresse prévue : guide.starrupture.xperium.be · pas encore en ligne</p>
+</footer>
+<script src="minuteur.js" defer></script>
+<script src="copilote-donnees.js" defer></script>
+<script src="compagnon.js" defer></script>
+<script src="anime.js" defer></script>
+<script src="compteur.js" defer></script>
+</body>
+</html>
