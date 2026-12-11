@@ -12,7 +12,7 @@
   var h = location.hash.match(/recette=([a-z]+)/);
   if (h && C.panne(h[1]) && !C.panne(h[1]).phrase) { E.recette = h[1]; E.etape = 0; garder(); }
   var sel = $("cp-choix");
-  RECETTES.forEach(function (p) { var o = document.createElement("option"); o.value = p.id; o.textContent = "Ma base " + p.dit + (p.sure ? "" : " (à vérifier en jeu)"); sel.appendChild(o); });
+  RECETTES.forEach(function (p) { var o = document.createElement("option"); o.value = p.id; o.textContent = "Ma base " + p.dit + (p.sure ? "" : " (selon des joueurs)"); sel.appendChild(o); });
   sel.addEventListener("change", function () { E.recette = sel.value; E.etape = 0; garder(); dessinerRecette(); });
 
   function dessinerRecette() {

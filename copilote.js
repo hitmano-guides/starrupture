@@ -13,9 +13,9 @@
     if (p.phrase) { montrerPhrase(true); $("phrase").classList.add("en-avant"); $("phrase").querySelector("button").focus(); return; }
     $("phrase").classList.remove("en-avant");
     var h = '<div class="remede-txt">';
-    h += '<p class="remede-sur">' + (p.urgent ? "Urgent · " : "") + "Ma base " + esc(p.dit) + (p.sure ? "" : ' <span class="verif">◇ à vérifier en jeu</span>') + "</p>";
+    h += '<p class="remede-sur">' + (p.urgent ? "Urgent · " : "") + "Ma base " + esc(p.dit) + (p.sure ? "" : ' <span class="etq">selon des joueurs</span>') + "</p>";
     h += '<p class="remede-symptome">' + esc(p.symptome) + "</p>";
-    h += '<p class="remede-titre">3 gestes maintenant' + (p.sure ? "" : ' <span class="verif">◇ à vérifier en jeu</span>') + "</p>";
+    h += '<p class="remede-titre">3 gestes maintenant' + (p.sure ? "" : ' <span class="etq">selon des joueurs</span>') + "</p>";
     h += '<ol class="gestes">' + p.gestes.map(function (g) { return "<li>" + g + "</li>"; }).join("") + "</ol>";
     if (p.source) h += '<p class="remede-source">Source : ' + esc(p.source) + "</p>";
     h += '<p class="remede-actions">';

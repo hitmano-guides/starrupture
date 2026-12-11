@@ -5,7 +5,7 @@
       gestes: ["<b>Rentre</b> à l'abri tout de suite : l'alerte dure environ 2 minutes avant la vague.",
                "<b>Reste</b> à couvert pendant la vague, la chaleur et la brûlure (environ 1 minute).",
                "<b>Prépare</b> ta sortie au refroidissement, puis <b>ressors</b> : sol nu, c'est le moment des grottes."],
-      source: "Durées et conseils du Minuteur de Rupture (mesures de la communauté, Update 3, réglage Normal) · à vérifier en jeu",
+      source: "Durées et conseils du Minuteur de Rupture (mesures de la communauté, Update 3, réglage Normal) · selon des joueurs",
       guide: "La Rupture expliquée : les 4 phases, l'abri, l'après", outil: ["minuteur.html", "Ouvrir le minuteur"] },
     { id: "surchauffe", dit: "…surchauffe", sure: false,
       symptome: "La base chauffe trop (le guide prévu « Le Base Core » est écrit pour ça).",
