@@ -1,0 +1,28 @@
+/* « Signaler une erreur » : la fenêtre du formulaire */
+dialog.sig{box-sizing:border-box;width:min(640px,calc(100vw - 16px));max-height:calc(100vh - 16px);overflow:auto;margin:auto;padding:20px 24px 18px;border:1px solid rgba(255,106,26,.3);border-top:3px solid #ff6a1a;border-radius:0;background:#16100d;color:#e9dccd;font:16px/1.45 "IBM Plex Sans","Segoe UI",sans-serif;scrollbar-width:thin;scrollbar-color:#8a5a35 transparent}
+dialog.sig::backdrop{background:rgba(6,3,2,.8)}
+.sig .sig-form{display:block;margin:0;padding:0;border:0;background:none;max-width:none}
+.sig h2{margin:0 0 8px;padding:0 0 9px;border:0;font:700 24px/1.15 "Oxanium","Arial Narrow",sans-serif;font-stretch:condensed;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:.04em;color:#f4e9de;background:linear-gradient(90deg,#c2261a,#ffb347) left bottom/72px 3px no-repeat}
+.sig h2::before,.sig h2::after{content:none}
+.sig p{margin:8px 0;max-width:none}.sig .sig-lieu{padding:8px 12px;border-left:3px solid #ff6a1a;background:#120c0a}
+.sig .sig-champ{display:block;margin:12px 0 0}.sig .sig-champ span{display:block;margin-bottom:7px;font-weight:600;color:#f4e9de}.sig .sig-champ small{font-size:14px;font-weight:400;color:#c9b8a8}
+.sig textarea,.sig .sig-champ input{box-sizing:border-box;display:block;width:100%;margin:0;padding:9px 11px;border:1px solid rgba(255,179,71,.45);border-radius:0;background:#120c0a;color:#f4e9de;font:inherit;resize:vertical}.sig textarea::placeholder,.sig input::placeholder{color:#b3a08f;opacity:1}
+.sig textarea:focus-visible,.sig input:focus-visible,.sig summary:focus-visible,.sig a:focus-visible{outline:3px solid #ffb347;outline-offset:2px}
+.sig .sig-deux{display:grid;grid-template-columns:1fr 1.5fr;gap:0 16px;align-items:end}
+.sig .sig-piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sig .sig-lieu small{display:block;font-size:14px;color:#c9b8a8}
+.sig .sig-prive{margin-top:12px;font-size:15px;color:#c9b8a8}.sig .sig-plus{margin:3px 0 0;font-size:15px;color:#c9b8a8}.sig .sig-plus summary{width:max-content;max-width:100%;cursor:pointer;color:#ff6a1a;text-decoration:underline;text-underline-offset:3px}.sig .sig-plus p{margin:7px 0}.sig .sig-plus a{color:#ff6a1a;text-underline-offset:3px}
+.sig .sig-etat{min-height:1.45em;margin:10px 0;font-weight:600}.sig .sig-etat.non{color:#ff9a7a}.sig .sig-etat.oui{color:#4cc38a}
+.sig .sig-boutons{position:sticky;bottom:-18px;margin:0 0 -18px;padding:8px 0 18px;background:#16100d;display:flex;justify-content:flex-end;gap:12px}
+.sig button{margin:0;min-height:46px;padding:6px 28px;border:0;font:700 17px/1 "Oxanium","Arial Narrow",sans-serif;font-stretch:condensed;font-variation-settings:"wdth" 75;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.sig .sig-fermer{background:rgba(255,106,26,.12);color:#f4e9de;box-shadow:inset 0 0 0 1px rgba(255,106,26,.6)}.sig .sig-envoyer{background:linear-gradient(90deg,#ff6a1a,#ffb347);color:#1a0b04}.sig button:hover{filter:brightness(1.12)}.sig button:disabled{opacity:.6;cursor:default}
+/* les coins sont coupés en biais : le cadre du clavier se dessine à l'intérieur */
+.sig button:focus-visible{outline:3px solid #1a0b04;outline-offset:-6px}.sig .sig-fermer:focus-visible{outline-color:#ffb347}
+/* après l'envoi : seulement « Merci » */
+.sig.parti .sig-intro,.sig.parti .sig-lieu,.sig.parti .sig-champ,.sig.parti .sig-prive,.sig.parti .sig-plus,.sig.parti .sig-envoyer{display:none}.sig.parti .sig-etat{margin:16px 0 22px;font-size:20px}
+.sig-js .sig-sansjs,html:not(.sig-js) .sig-ouvrir{display:none}
+@media (max-width:600px){.sig .sig-deux{grid-template-columns:minmax(0,1fr)}}
+@media print{.sig{display:none}}
+/* « À propos » et bas de page */
+.contact .sig-ouvrir{margin:22px 0 18px}.vie-privee p + p{margin-top:12px}
+.style-a .pied .petit{opacity:1;color:#c9b8a8}

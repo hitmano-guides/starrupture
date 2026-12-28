@@ -3,18 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>À propos · Guides StarRupture</title>
+<title>À propos de ce site de guides StarRupture</title>
+<meta name="description" content="Un site de fans, non officiel, pour jouer à StarRupture en français : qui écrit les guides, d’où viennent nos informations et comment nous contacter.">
 <link rel="stylesheet" href="commun.css">
 <link rel="stylesheet" href="style-a.css">
 <link rel="stylesheet" href="guides-v3.css?v=1">
 <link rel="icon" type="image/png" href="images/embleme.png">
 <link rel="canonical" href="https://guide.starrupture.xperium.be/a-propos.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Guides StarRupture">
+<meta property="og:title" content="À propos de ce site de guides StarRupture">
+<meta property="og:description" content="Un site de fans, non officiel, pour jouer à StarRupture en français : qui écrit les guides, d’où viennent nos informations et comment nous contacter.">
+<meta property="og:url" content="https://guide.starrupture.xperium.be/a-propos.html">
+<meta property="og:image" content="https://guide.starrupture.xperium.be/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Guides StarRupture en français, par Hitmano">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="signaler.css?v=5cd4c4aa">
 </head>
-<body class="style-a">
+<body class="style-a" data-nom="À propos">
 
 <header class="tete">
   <a class="marque" href="index.html"><img class="emb-img" src="images/embleme.png" alt="Emblème des Guides StarRupture : une étoile fendue au-dessus d'une petite base" width="52" height="52"><span class="marque-nom">Guides <b>StarRupture</b></span></a>
-  <nav class="menu"><a href="index.html">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html" aria-current="page">À propos</a><a class="bt-contact" href="a-propos.html#contact">Nous contacter</a></nav>
+  <nav class="menu"><a href="index.html">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html" aria-current="page">À propos</a><a class="bt-contact" href="a-propos.html#contact" data-signaler>Nous contacter</a></nav>
 </header>
 
 <section class="tete-page">
@@ -34,7 +47,7 @@
         <li>Gratuit, sans compte, sans publicité.</li>
         <li>Chaque guide dit pour quelle version du jeu il est écrit.</li>
         <li>Chaque guide cite ses sources et marque chaque information : <span class="etq etq-ok">✔ sûr</span>, <span class="etq">selon des joueurs</span> ou <span class="etq etq-v">non publié</span>.</li>
-        <li>Aucune capture du jeu : les images sont faites exprès pour le site.</li>
+        <li>Dans les guides, les captures du jeu sont celles du studio (© Creepy Jar S.A.), montrées telles quelles. Les schémas et les autres images sont faits pour le site.</li>
       </ul>
     </div>
   </div>
@@ -50,8 +63,8 @@
 
 <section class="bloc adresse">
   <h2>L'adresse du site</h2>
-  <p class="chapo">Le site sera à l'adresse <b class="adresse-site">guide.starrupture.xperium.be</b>, comme le site des guides Manor Lords. Il n'est pas encore en ligne.</p>
-  <p class="note-bas">Un compteur de visites est prévu : il comptera les visites sans cookies et sans savoir qui vous êtes.</p>
+  <p class="chapo">Le site est en ligne à l’adresse <b class="adresse-site">guide.starrupture.xperium.be</b>.</p>
+  <p class="note-bas">Ce site ne compte pas les visites.</p>
 </section>
 
 <section class="bloc sources">
@@ -61,19 +74,29 @@
     <li><span class="fam">Joueurs</span><span class="t">Le wiki des fans starrupturewiki.org (chaque page dit quand elle a été vérifiée)</span></li>
     <li><span class="fam">Joueurs</span><span class="t">L'outil starrupture.tools, pour les recettes et la production</span></li>
   </ul>
-  <p class="note-bas">On résume avec nos mots : aucun texte ni aucune image n'est repris ailleurs.</p>
+  <p class="note-bas">On résume avec nos mots. La source de chaque capture est écrite à la fin de chaque guide.</p>
 </section>
 
 <section class="bloc contact" id="contact">
   <h2>Nous contacter</h2>
-  <p class="chapo">Une erreur dans un guide, une idée de sujet ? Le formulaire de contact arrive bientôt.</p>
+  <p class="chapo">Une erreur dans un guide ? Un message suffit, sans compte.</p>
+  <p class="sig-ouvrir"><a class="bt bt-plein" href="#contact" data-signaler>Signaler une erreur</a></p>
+  <p class="note-bas sig-sansjs">Ce formulaire a besoin de JavaScript, qui est coupé dans ton navigateur. Allume-le, puis recharge la page.</p>
+  <p class="note-bas">Pour un bug du jeu, c’est le studio qui peut aider : <a href="https://starrupture-game.com/support/" target="_blank" rel="noopener">page d’aide officielle (s’ouvre dans un nouvel onglet)</a></p>
+</section>
+
+<section class="bloc vie-privee" id="vie-privee">
+  <h2>Vie privée</h2>
+  <p>Le message passe par le service Web3Forms, qui nous l’envoie par mail et le garde 7 jours. Dans notre boîte mail, il reste 1 an au plus, puis nous l’effaçons. L’adresse mail est facultative : elle sert seulement à répondre.</p>
+  <p>Le détail et les droits de chacun sont dans le formulaire, sous « En savoir plus ».</p>
 </section>
 
 <footer class="pied">
-  <p>Site de fans, non officiel. StarRupture est un jeu du studio Creepy Jar. Aucune capture du jeu sur ce site. <a href="a-propos.html">À propos du site</a></p>
-  <p class="petit">Adresse prévue : guide.starrupture.xperium.be · pas encore en ligne</p>
+  <p>Site de fans, non officiel. StarRupture est un jeu du studio Creepy Jar. Captures du jeu dans les guides : © Creepy Jar S.A. <a href="a-propos.html">À propos du site</a></p>
+  <p class="petit">Aussi par Hitmano : <a href="https://guide.defilade.xperium.be/">Defilade</a> · <a href="https://guide.manorlords.xperium.be/">Manor Lords</a></p>
 </footer>
 <script src="anime.js" defer></script>
+<script src="signaler.js?v=a97a417c" defer></script>
 <script src="compteur.js" defer></script>
 </body>
 </html>
