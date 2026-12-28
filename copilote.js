@@ -21,7 +21,7 @@
     h += '<p class="remede-actions">';
     if (p.outil) h += '<a class="bt bt-plein" href="' + p.outil[0] + '">' + esc(p.outil[1]) + "</a>";
     h += '<a class="bt bt-vide" href="compagnon.html#recette=' + p.id + '">Suivre ces gestes dans le compagnon</a></p>';
-    h += '<p class="remede-guide">Pour comprendre → <b>' + esc(p.guide) + '</b> <span class="prevu">guide prévu</span></p>';
+    h += '<p class="remede-guide">Pour comprendre → <b>' + esc(p.guide) + '</b> · <a href="' + p.lien + '">Lire le guide</a></p>';
     h += "</div>";
     h += '<figure class="img-vraie remede-img"><img src="images/voyant-remede.png" alt="" width="1122" height="1402" decoding="async"></figure>';
     zone.className = "remede on" + (p.urgent ? " urgent" : "");
@@ -33,8 +33,8 @@
     panneChoisie = null;
     var r = C.reponses(choix.je, choix.veux), h = '<div class="remede-txt"><p class="remede-sur">Je suis ' + esc(libelle("je")) + " et je veux " + esc(libelle("veux")) + '</p><ul class="trois">';
     r.forEach(function (x) {
-      h += '<li><span class="quoi">' + x[0] + "</span><div><b>" + esc(x[1]) + "</b>" + (x[3] ? "" : ' <span class="prevu">prévu</span>') + "<p>" + esc(x[2]) + "</p></div>" +
-        (x[3] ? '<a class="bt bt-plein" href="' + x[3] + '">Ouvrir</a>' : '<a class="bt bt-vide" href="guides.html">Voir les guides prévus</a>') + "</li>";
+      h += '<li><span class="quoi">' + x[0] + "</span><div><b>" + esc(x[1]) + "</b>" + "<p>" + esc(x[2]) + "</p></div>" +
+        '<a class="bt bt-plein" href="' + x[3] + '">Ouvrir</a></li>';
     });
     h += "</ul></div>";
     zone.className = "remede on phrase-rep"; zone.innerHTML = h;

@@ -30,7 +30,7 @@
   }
   function avancer(d) {
     var n = recette().gestes.length;
-    if (d > 0 && E.etape === n - 1) { $("cp-action").innerHTML = "Les 3 gestes sont faits. Pour comprendre : <b>" + recette().guide + "</b> (guide prévu)."; $("cp-num").textContent = "Terminé"; return; }
+    if (d > 0 && E.etape === n - 1) { $("cp-action").innerHTML = "Les 3 gestes sont faits. Pour comprendre : <b>" + recette().guide + "</b> · <a href='" + recette().lien + "' target='_blank' rel='noopener'>Lire le guide</a>"; $("cp-num").textContent = "Terminé"; return; }
     E.etape = Math.max(0, Math.min(n - 1, (E.etape || 0) + d)); garder(); dessinerRecette();
   }
   $("cp-suivant").addEventListener("click", function () { avancer(1); });
