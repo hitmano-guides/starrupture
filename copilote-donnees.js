@@ -34,7 +34,7 @@
   var REPONSES = {
     minuteur: ["Outil", "Le Minuteur de Rupture", "Cale-le en 10 secondes sur ta partie : il te prévient avant la vague.", "minuteur.html"],
     compagnon: ["Outil", "Le compagnon de partie", "Le minuteur et l'étape du moment, dans une petite fenêtre au-dessus du jeu.", "compagnon.html"],
-    debuter: ["Guide", "Bien démarrer sur Arcadia-7", "Boire et manger, l'arme et l'outil de minage, le Base Core, l'habitat, l'abri pendant la Rupture.", "guide-01.html"],
+    debuter: ["Guide", "Bien démarrer", "Les 8 premières étapes, boire et manger, le Base Core, l'habitat, l'abri pendant la Rupture.", "guide-01.html"],
     rupture: ["Guide", "La Rupture expliquée : les 4 phases, l'abri, l'après", "Les phases, les grottes et le quartz après la vague, la fréquence réglable.", "guide-03.html"],
     core: ["Guide", "Le Base Core : chaleur, refroidissement, plusieurs bases", "La capacité de surchauffe, les amplificateurs, l'amélioration du cœur.", "guide-06.html"],
     rails: ["Guide", "Les rails sans prise de tête", "Le principe « à la demande », les rails 1, 2 et 3, les carrefours, les priorités des drones.", "guide-07.html"],
