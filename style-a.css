@@ -492,3 +492,4 @@
 
 .verif{display:inline-block;margin-left:8px;font-size:13px;font-style:italic;font-weight:400;letter-spacing:0;text-transform:none;opacity:.85;vertical-align:middle}
 .style-a .alerte .verif{color:#fff}
+@media (max-width:700px){.style-a .hero-minuteur .alerte-titre{white-space:normal}.style-a .hero-txt::before{width:auto;right:0}}

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StarRupture : les rails, transporter et stocker</title>
-<meta name="description" content="Relier les bâtiments de StarRupture avec les rails et leurs drones : les pièces, les stocks tampons et une première ligne en 5 étapes.">
+<title>StarRupture : les rails, relier et débloquer son usine</title>
+<meta name="description" content="Les rails de StarRupture : poser le premier, combien d’objets passent, partager et réunir des lignes, régler les priorités et trouver la panne.">
 <link rel="stylesheet" href="commun.css">
 <link rel="stylesheet" href="style-a.css">
 <link rel="stylesheet" href="guides-v3.css?v=1">
@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Guides StarRupture">
-<meta property="og:title" content="StarRupture : les rails, transporter et stocker">
-<meta property="og:description" content="Relier les bâtiments de StarRupture avec les rails et leurs drones : les pièces, les stocks tampons et une première ligne en 5 étapes.">
+<meta property="og:title" content="StarRupture : les rails, relier et débloquer son usine">
+<meta property="og:description" content="Les rails de StarRupture : poser le premier, combien d’objets passent, partager et réunir des lignes, régler les priorités et trouver la panne.">
 <meta property="og:url" content="https://guide.starrupture.xperium.be/guide-07.html">
 <meta property="og:image" content="https://guide.starrupture.xperium.be/images/partage.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="signaler.css?v=5cd4c4aa">
 </head>
-<body class="style-a" data-nom="Guide 7, Les rails sans prise de tête">
+<body class="style-a" data-nom="Guide 7, Les rails">
 <header class="tete">
   <a class="marque" href="index.html"><img class="emb-img" src="images/embleme.png" alt="Emblème des Guides StarRupture : une étoile fendue au-dessus d'une petite base" width="52" height="52"><span class="marque-nom">Guides <b>StarRupture</b></span></a>
   <nav class="menu"><a href="index.html">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a><a class="bt-contact" href="a-propos.html#contact" data-signaler>Nous contacter</a></nav>
@@ -33,31 +33,31 @@
 <section class="tete-page gp-tete">
   <p class="sur"><a href="guides.html">Les guides</a> › Guide n° 7 · Usine</p>
   <div class="gp-livre">
-    <figure class="img-vraie gp-couv"><img src="images/guides/guide-07.jpg" alt="Illustration du guide « Les rails sans prise de tête »" width="1672" height="941" loading="lazy" decoding="async"></figure>
+    <figure class="img-vraie gp-couv"><img src="images/guides/guide-07.jpg?v=20261229a" alt="Illustration du guide « Les rails »" width="1402" height="789" loading="lazy" decoding="async"></figure>
     <div class="gp-fiche">
-      <h1 class="titre-page gp-titre">Les rails sans prise de tête</h1>
-      <p class="chapo">Transporter, stocker, livrer</p>
-      <p class="gp-pour"><b>En bref :</b> Dans StarRupture, vos bâtiments ne se passent pas les objets tout seuls : il faut les relier. Les rails (avec leurs drones) sont le système de transport de la base.</p>
-      <p class="boutons gp-boutons"><a class="bt bt-plein" href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261211a" target="_blank" rel="noopener">Lire en ligne<span class="cache"> le guide 7 (s’ouvre dans un nouvel onglet)</span></a><a class="bt bt-vide" href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261211a" download>Télécharger le PDF<span class="cache"> du guide 7</span> · 2,4 Mo</a></p>
-      <p class="version">18 pages · Écrit pour StarRupture, Update 3 « Custom Game », sortie le 19/11/2026.</p>
+      <h1 class="titre-page gp-titre">Les rails</h1>
+      <p class="chapo">Relier, partager et débloquer ton usine sans prise de tête</p>
+      <p class="gp-pour"><b>En bref :</b> Des drones suivent les rails et portent les objets d’un bâtiment à l’autre. Lis les chapitres 1 à 3 avant de poser ton premier rail ; la dernière page sert quand quelque chose bloque.</p>
+      <p class="boutons gp-boutons"><a class="bt bt-plein" href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261229a" target="_blank" rel="noopener">Lire en ligne<span class="cache"> le guide 7 (s’ouvre dans un nouvel onglet)</span></a><a class="bt bt-vide" href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261229a" download>Télécharger le PDF<span class="cache"> du guide 7</span> · 3,8 Mo</a></p>
+      <p class="version">20 pages · Nouvelle version du 29/12/2026 · Écrit pour StarRupture, Update 3 « Custom Game », et le correctif 0.4.1 du 09/12/2026.</p>
     </div>
   </div>
 </section>
 
 <section class="bloc gp-table" aria-labelledby="t-table">
   <h2 id="t-table">Dans ce guide</h2>
-  <ol class="gp-som"><li><span class="gp-n">1</span><span class="gp-t">Pourquoi on parle de rails</span><span class="gp-p"><span class="cache">page </span>3</span></li><li><span class="gp-n">2</span><span class="gp-t">Le principe : un système « à la demande »</span><span class="gp-p"><span class="cache">page </span>4</span></li><li><span class="gp-n">3</span><span class="gp-t">Les pièces du système</span><span class="gp-p"><span class="cache">page </span>5</span></li><li><span class="gp-n">4</span><span class="gp-t">Ce que l’update 1 a changé (09/04/2026)</span><span class="gp-p"><span class="cache">page </span>6</span></li><li><span class="gp-n">5</span><span class="gp-t">Ce que l’update 2 a changé (02/09/2026)</span><span class="gp-p"><span class="cache">page </span>8</span></li><li><span class="gp-n">6</span><span class="gp-t">Ce que l’update 3 a changé (19/11/2026)</span><span class="gp-p"><span class="cache">page </span>10</span></li><li><span class="gp-n">7</span><span class="gp-t">Les stocks tampons, expliqués simplement</span><span class="gp-p"><span class="cache">page </span>11</span></li><li><span class="gp-n">8</span><span class="gp-t">Un plan en 5 étapes pour une première ligne</span><span class="gp-p"><span class="cache">page </span>12</span></li><li><span class="gp-n">9</span><span class="gp-t">Rails et chaleur : le piège</span><span class="gp-p"><span class="cache">page </span>13</span></li><li><span class="gp-n">10</span><span class="gp-t">Les 6 erreurs à éviter</span><span class="gp-p"><span class="cache">page </span>14</span></li><li><span class="gp-n">11</span><span class="gp-t">Outils de joueurs pour planifier</span><span class="gp-p"><span class="cache">page </span>15</span></li><li><span class="gp-n">12</span><span class="gp-t">Ce qui reste flou (honnêteté)</span><span class="gp-p"><span class="cache">page </span>16</span></li><li><span class="gp-n">13</span><span class="gp-t">Sources</span><span class="gp-p"><span class="cache">page </span>17</span></li></ol>
+  <ol class="gp-som"><li><span class="gp-n">1</span><span class="gp-t">Comprendre les rails</span><span class="gp-p"><span class="cache">page </span>4</span></li><li><span class="gp-n">2</span><span class="gp-t">Ce que tu débloques, et quand</span><span class="gp-p"><span class="cache">page </span>6</span></li><li><span class="gp-n">3</span><span class="gp-t">Poser ton premier rail</span><span class="gp-p"><span class="cache">page </span>7</span></li><li><span class="gp-n">4</span><span class="gp-t">Combien passe sur un rail</span><span class="gp-p"><span class="cache">page </span>9</span></li><li><span class="gp-n">5</span><span class="gp-t">Partager et réunir</span><span class="gp-p"><span class="cache">page </span>11</span></li><li><span class="gp-n">6</span><span class="gp-t">Priorités et stocks</span><span class="gp-p"><span class="cache">page </span>13</span></li><li><span class="gp-n">7</span><span class="gp-t">Envoyer loin</span><span class="gp-p"><span class="cache">page </span>15</span></li><li><span class="gp-n">8</span><span class="gp-t">Les erreurs à éviter</span><span class="gp-p"><span class="cache">page </span>16</span></li><li><span class="gp-n">9</span><span class="gp-t">Quand ça bloque</span><span class="gp-p"><span class="cache">page </span>17</span></li><li><span class="gp-n">10</span><span class="gp-t">Page à garder à côté de l’écran</span><span class="gp-p"><span class="cache">page </span>19</span></li></ol>
 </section>
 
 <section class="bloc gp-feuil" aria-labelledby="t-feuil">
   <h2 id="t-feuil">Feuilleter</h2>
-  <div class="gp-pages"><a href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261211a#page=2" target="_blank" rel="noopener"><img src="images/pages/guide-07-p2.jpg" alt="Page 2 du guide 7" width="598" height="845" loading="lazy" decoding="async"><span>page 2</span></a><a href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261211a#page=8" target="_blank" rel="noopener"><img src="images/pages/guide-07-p8.jpg" alt="Page 8 du guide 7" width="598" height="845" loading="lazy" decoding="async"><span>page 8</span></a><a href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261211a#page=17" target="_blank" rel="noopener"><img src="images/pages/guide-07-p17.jpg" alt="Page 17 du guide 7" width="598" height="845" loading="lazy" decoding="async"><span>page 17</span></a></div>
+  <div class="gp-pages"><a href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261229a#page=2" target="_blank" rel="noopener"><img src="images/pages/guide-07-p2.jpg?v=20261229a" alt="Page 2 du guide 7" width="598" height="845" loading="lazy" decoding="async"><span>page 2</span></a><a href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261229a#page=7" target="_blank" rel="noopener"><img src="images/pages/guide-07-p7.jpg?v=20261229a" alt="Page 7 du guide 7" width="598" height="845" loading="lazy" decoding="async"><span>page 7</span></a><a href="guides/Guide-StarRupture-07-les-rails.pdf?v=20261229a#page=19" target="_blank" rel="noopener"><img src="images/pages/guide-07-p19.jpg?v=20261229a" alt="Page 19 du guide 7" width="598" height="845" loading="lazy" decoding="async"><span>page 19</span></a></div>
 </section>
 
 <section class="bloc gp-etq" aria-labelledby="t-etq">
   <h2 id="t-etq">Les étiquettes</h2>
-  <ul class="gp-leg"><li><span class="etq etq-ok">✔ sûr</span> = confirmé par une source officielle (annonces du studio, patch notes, fiche Steam).</li><li><span class="etq">selon des joueurs</span> = indiqué par le wiki, par la presse ou par des joueurs ; le studio ne l’a pas écrit.</li><li><span class="etq etq-v">non publié</span> = le studio ne le dit nulle part et nous n’avons aucune source solide : ne vous y fiez pas.</li><li><span class="etq etq-c">notre conseil</span> = un avis de notre équipe, pas une règle du jeu.</li></ul>
-  <p class="note-bas">Ce guide dit pour quelle version du jeu il est écrit et cite ses sources à la fin. Le jeu est en accès anticipé : tout peut changer.</p>
+  <ul class="gp-leg"><li><span class="etq etq-v">non confirmé</span> = un point sans preuve assez solide : regarde ce que ton jeu affiche.</li><li><span class="etq">selon des joueurs</span> = des joueurs le disent ; le studio ne l’a pas écrit.</li></ul>
+  <p class="note-bas">Le jeu est en accès anticipé : tout peut encore changer.</p>
   <p class="gp-nav"><a href="guide-06.html">← Guide 6 · Le Base Core</a><a href="guide-08.html">Guide 8 · Les corporations →</a></p>
 </section>
 </main>
