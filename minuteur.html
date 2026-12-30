@@ -3,124 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StarRupture : minuteur de la Rupture</title>
-<meta name="description" content="Cale le minuteur une fois sur ta partie de StarRupture : il compte ensuite tout seul et te prévient avant la vague de la Rupture.">
-<link rel="stylesheet" href="commun.css">
-<link rel="stylesheet" href="style-a.css">
-<link rel="stylesheet" href="guides-v3.css?v=1">
-<link rel="icon" type="image/png" href="images/embleme.png">
+<title>StarRupture : minuteur de la Rupture</title>
+<meta name="description" content="Cale le minuteur une fois sur ta partie de StarRupture : il compte ensuite tout seul et te prévient avant la vague de la Rupture.">
+<meta name="author" content="Hitmano">
+<meta name="theme-color" content="#131110">
+<link rel="stylesheet" href="signaler.css?v=5126c9a5">
+<link rel="stylesheet" href="site.css?v=5aec6a48">
+<link rel="icon" type="image/png" sizes="96x96" href="images/icone-96.png">
 <link rel="canonical" href="https://guide.starrupture.xperium.be/minuteur.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Guides StarRupture">
-<meta property="og:title" content="StarRupture : minuteur de la Rupture">
-<meta property="og:description" content="Cale le minuteur une fois sur ta partie de StarRupture : il compte ensuite tout seul et te prévient avant la vague de la Rupture.">
+<meta property="og:title" content="StarRupture : minuteur de la Rupture">
+<meta property="og:description" content="Cale le minuteur une fois sur ta partie de StarRupture : il compte ensuite tout seul et te prévient avant la vague de la Rupture.">
 <meta property="og:url" content="https://guide.starrupture.xperium.be/minuteur.html">
 <meta property="og:image" content="https://guide.starrupture.xperium.be/images/partage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Guides StarRupture en français, par Hitmano">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="signaler.css?v=5cd4c4aa">
 </head>
 <body class="style-a" data-nom="Minuteur de Rupture">
-
-<header class="tete">
-  <a class="marque" href="index.html"><img class="emb-img" src="images/embleme.png" alt="Emblème des Guides StarRupture : une étoile fendue au-dessus d'une petite base" width="52" height="52"><span class="marque-nom">Guides <b>StarRupture</b></span></a>
-  <nav class="menu"><a href="index.html">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html" aria-current="page">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a><a class="bt-contact" href="a-propos.html#contact" data-signaler>Nous contacter</a></nav>
-</header>
-
-<section class="tete-page">
-  <p class="sur">Guides StarRupture · Minuteur de Rupture</p>
-  <h1 class="titre-page">Minuteur de Rupture</h1>
-  <p class="chapo">La Rupture tourne à son propre rythme dans chaque partie. Cale ce minuteur une fois sur la tienne : il compte ensuite tout seul et te prévient avant la vague.</p>
-  <p class="version">Valable pour : Update 3 (19/11/2026)</p>
-</section>
-
-<section class="bloc minuteur" id="minuteur" aria-live="polite">
-  <p class="honnete">Ce minuteur ne lit pas ton jeu. Cale-le une fois, il compte ensuite tout seul. Si tu mets le jeu en pause, appuie sur Pause ici aussi.</p>
-  <div class="m-equipe" id="m-equipe" hidden>
-    <p><b>Lien d'équipe reçu.</b> Ton équipe a partagé l'heure de sa prochaine alerte.</p>
-    <button type="button" class="bt bt-plein" id="m-equipe-oui">Utiliser le minuteur de mon équipe</button>
-  </div>
-  <div class="m-ecran">
-    <div class="m-temps">
-      <p class="m-chiffre" id="m-chiffre">--:--</p>
-      <p class="m-quoi" id="m-quoi">pas encore calé sur ta partie</p>
-    </div>
-    <div class="m-etat">
-      <p class="m-phase" id="m-phase">Pas réglé</p>
-      <p class="m-conseil" id="m-conseil">Choisis une des trois façons ci-dessous : 10 secondes suffisent.</p>
-    </div>
-  </div>
-  <ol class="frise-phases" id="frise-phases" aria-label="Les 9 phases du cycle"></ol>
-  <p class="frise-legende"><b>En rouge, au début :</b> alerte, éruption, vague de feu, chaleur extrême, brûlure, refroidissement (environ 3 min 30 en tout).</p>
-  <p class="m-message" id="m-message" role="status"></p>
-
-  <div class="m-caler">
-    <div class="m-facon">
-      <h3><span class="num">1</span>La vague vient de frapper</h3>
-      <p>Le plus simple : appuie au moment où la vague de feu touche la surface.</p>
-      <button type="button" class="bt bt-plein" id="m-vague">La vague vient de frapper</button>
-    </div>
-    <div class="m-facon">
-      <h3><span class="num">2</span>Ça vient de commencer</h3>
-      <p>Tu sais dans quelle phase tu es ? Appuie quand elle commence.</p>
-      <ul class="m-phases-boutons" id="m-phases-boutons"></ul>
-    </div>
-    <div class="m-facon">
-      <h3><span class="num">3</span>Il reste…</h3>
-      <p>Tu connais le temps qui reste avant la prochaine alerte (par exemple grâce à un mod) ? Tape-le.</p>
-      <form class="m-reste-form" id="m-reste-form"><label for="m-reste">mm:ss</label><input id="m-reste" inputmode="numeric" placeholder="38:42" autocomplete="off"><button type="submit" class="bt bt-vide">Caler</button></form>
-    </div>
-  </div>
-
-  <div class="m-reglages">
-    <fieldset><legend>Fréquence de ma partie</legend>
-      <label><input type="radio" name="m-freq" value="rare"> Rare</label>
-      <label><input type="radio" name="m-freq" value="normal" checked> Normal</label>
-      <label><input type="radio" name="m-freq" value="souvent"> Souvent</label>
-    </fieldset>
-    <fieldset><legend>Me prévenir avant l'alerte</legend>
-      <label><input type="radio" name="m-prev" value="1"> 1 min</label>
-      <label><input type="radio" name="m-prev" value="2" checked> 2 min</label>
-      <label><input type="radio" name="m-prev" value="5"> 5 min</label>
-      <label><input type="radio" name="m-prev" value="10"> 10 min</label>
-      <label class="m-son"><input type="checkbox" id="m-son" checked> petit son</label>
-    </fieldset>
-    <div class="m-actions">
-      <button type="button" class="bt-petit" id="m-mesurer">Mesurer mon cycle</button>
-      <button type="button" class="bt-petit" id="m-pause">Pause</button>
-      <button type="button" class="bt-petit" id="m-lien">Lien pour mon équipe</button>
-      <button type="button" class="bt-petit" id="m-notif">Notification Windows</button>
-      <button type="button" class="bt-petit bt-discret" id="m-effacer">Tout effacer</button>
-    </div>
-  </div>
-  <p class="note-bas"><b>Mesurer mon cycle :</b> appuie quand une vague de feu frappe, puis à la vague suivante. Le minuteur apprend la vraie durée de TA partie, même en Rare ou en Souvent. Tout reste dans ton navigateur : pas de cookie, pas de compte, rien n'est envoyé. Le lien d'équipe ne contient que l'heure de la prochaine alerte.</p>
-</section>
-
-<section class="bloc phases">
-  <h2>Le cycle, phase par phase</h2>
-  <table class="tableau">
-    <thead><tr><th>Phase</th><th>Durée</th><th>Ce qu'il faut faire</th></tr></thead>
-    <tbody><tr><td>Alerte</td><td class="mono">1 min 58 s</td><td>Rentre à l'abri, vite !</td></tr><tr><td>Éruption</td><td class="mono">≈ 2 s</td><td>La vague arrive dans quelques secondes.</td></tr><tr><td>Vague de feu</td><td class="mono">10 s</td><td>Reste dans ton abri.</td></tr><tr><td>Chaleur extrême</td><td class="mono">20 s</td><td>Reste à couvert.</td></tr><tr><td>Brûlure</td><td class="mono">30 s</td><td>Le sol brûle encore : attends.</td></tr><tr><td>Refroidissement</td><td class="mono">30 s</td><td>La chaleur retombe : prépare ta sortie.</td></tr><tr><td>Planète brûlée</td><td class="mono">10 min</td><td>Tu peux sortir : sol nu, c'est le moment des grottes et de l'Ignitium.</td></tr><tr><td>Repousse</td><td class="mono">2 min 15 s</td><td>La nature revient.</td></tr><tr><td>Calme</td><td class="mono">40 min</td><td>Sans danger : explore et construis.</td></tr></tbody>
-    <tfoot><tr><td>Cycle entier</td><td class="mono">≈ 55 min 45 s</td><td>De l'alerte à l'alerte suivante.</td></tr></tfoot>
-  </table>
-  <p class="note-bas">Durées mesurées par la communauté — Update 3, réglage Normal — <span class="etq">selon des joueurs</span>. Le studio n'a publié aucun chiffre. Pour Rare et Souvent, utilise « Mesurer mon cycle ».</p>
-  <div class="encart">
-    <h3>Un minuteur exact, dans le jeu ?</h3>
-    <p>Des mods pour PC (par exemple « RuptureTimer ») affichent le vrai minuteur dans le jeu. C'est une simple information : ce site ne conseille pas de les installer.</p>
-  </div>
-  <p class="boutons"><a class="bt bt-vide" href="guide-03.html">Le guide « La Rupture »</a></p>
-</section>
-
-<footer class="pied">
-  <p>Site de fans, non officiel. StarRupture est un jeu du studio Creepy Jar. Captures du jeu dans les guides : © Creepy Jar S.A. <a href="a-propos.html">À propos du site</a></p>
-  <p class="petit">Aussi par Hitmano : <a href="https://guide.defilade.xperium.be/">Defilade</a> · <a href="https://guide.manorlords.xperium.be/">Manor Lords</a></p>
-</footer>
-<script src="minuteur.js" defer></script>
-<script src="anime.js" defer></script>
-<script src="signaler.js?v=a97a417c" defer></script>
-<script src="compteur.js" defer></script>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete"><div class="large">
+  <a class="marque" href="index.html"><img src="images/logo-starrupture.png" alt="Guides StarRupture, accueil" width="466" height="52"></a>
+  <nav class="menu" aria-label="Menu du site"><a href="index.html"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><path class="p" d="M50 12L6 50h13v38h23V64h16v24h23V50h13z"/></svg>Accueil</a><a href="guides.html">Les guides</a><a href="fiches.html">Les fiches</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html" aria-current="page">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a></nav>
+</div></header>
+<main id="contenu">
+<div class="large"><div class="deux-m">
+<section class="cadre min" id="minuteur"><div class="fond"><h1><svg class="s" viewBox="0 0 100 100" width="30" height="30" aria-hidden="true"><path class="p" d="M22 78a28 28 0 0 1 56 0z"/><path d="M50 36V16M26 46L14 32M74 46l12-14M10 78h80"/></svg>Minuteur de Rupture</h1>
+<div class="m-equipe" id="m-equipe" hidden><p><b>Lien d’équipe reçu.</b> Ton équipe a partagé l’heure de sa prochaine alerte.</p><button type="button" class="btn" id="m-equipe-oui">Utiliser le minuteur de mon équipe</button></div>
+<div class="cadran"><p class="m-chiffre" id="m-chiffre">--:--</p><p class="m-quoi" id="m-quoi">pas encore calé sur ta partie</p></div>
+<p class="m-phase" id="m-phase">Pas réglé</p><p class="m-conseil" id="m-conseil">Choisis une des trois façons ci-dessous : 10 secondes suffisent.</p>
+<ol class="frise-phases" id="frise-phases" aria-label="Les 9 phases du cycle"></ol>
+<p class="m-message" id="m-message" role="status"></p>
+<div class="trois-m"><button type="button" class="btn" id="m-vague">La vague vient de frapper</button><button type="button" class="btn" data-ouvre="p-phase" aria-expanded="false" aria-controls="p-phase">Ça vient de commencer</button><button type="button" class="btn" data-ouvre="p-reste" aria-expanded="false" aria-controls="p-reste">Il reste…</button></div>
+<div class="m-panneau" id="p-phase" hidden><p>Tu sais dans quelle phase tu es ? Appuie quand elle commence.</p><ul class="m-phases-boutons" id="m-phases-boutons"></ul></div>
+<div class="m-panneau" id="p-reste" hidden><p>Tu connais le temps qui reste avant la prochaine alerte ? Tape-le.</p><form class="m-reste-form" id="m-reste-form"><label for="m-reste">minutes:secondes</label><input id="m-reste" inputmode="numeric" placeholder="38:42" autocomplete="off"><button type="submit" class="bt-petit">Caler</button></form></div>
+<fieldset class="ligne"><legend>Fréquence de ma partie</legend><label><input type="radio" name="m-freq" value="rare"><span class="puce">Rare</span></label><label><input type="radio" name="m-freq" value="normal" checked><span class="puce">Normal</span></label><label><input type="radio" name="m-freq" value="souvent"><span class="puce">Souvent</span></label></fieldset>
+<fieldset class="ligne"><legend>Me prévenir avant l’alerte</legend><label><input type="radio" name="m-prev" value="1"><span class="puce">1 min</span></label><label><input type="radio" name="m-prev" value="2" checked><span class="puce">2 min</span></label><label><input type="radio" name="m-prev" value="5"><span class="puce">5 min</span></label><label><input type="radio" name="m-prev" value="10"><span class="puce">10 min</span></label><label class="m-son"><input type="checkbox" id="m-son" checked><span class="puce">petit son</span></label></fieldset>
+<div class="ligne"><button type="button" class="bt-petit" id="m-mesurer">Mesurer mon cycle</button><button type="button" class="bt-petit" id="m-pause">Pause</button><button type="button" class="bt-petit" id="m-lien">Lien pour mon équipe</button><button type="button" class="bt-petit" id="m-notif">Notification Windows</button><button type="button" class="bt-petit" id="m-effacer">Tout effacer</button></div>
+</div></section>
+<section class="cadre base" id="ma-base"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="40" height="40" aria-hidden="true"><path d="M10 62a40 34 0 0 1 80 0M8 90h84M28 90V76l22-14 22 14v14M42 90V80h16v10"/><path d="M50 6v10M30 10l5 9M70 10l-5 9M12 24l10 5M88 24l-10 5"/></svg>Là, ma base…</h2><p>Dis ce qui t’arrive, en un clic.</p>
+<div class="pannes" id="pannes" role="group" aria-label="Ce qui arrive à ta base"></div>
+<p class="phrase" id="phrase">Je suis <span class="trou" data-cle="je"></span> et je veux <span class="trou" data-cle="veux"></span>.</p>
+<div class="remede" id="remede" aria-live="polite"><noscript><p>Le copilote a besoin de JavaScript. Sans lui : <a href="guides.html">les guides</a>.</p></noscript></div>
+<img src="images/chapitres/g03-image-2.jpg" alt="" width="1120" height="746" class="photo la" loading="lazy" decoding="async"></div></section></div>
+<section class="cadre marge"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="32" height="32" aria-hidden="true"><path d="M8 72h84M22 72v14M70 72v14"/><rect x="20" y="42" width="36" height="20" rx="8"/><path d="M68 34l20 18-20 18"/></svg>Le cycle, phase par phase</h2><div class="cases"><div class="case" style="border-color:#d8b023" data-phase="Alerte">Alerte<span>1&nbsp;min&nbsp;58&nbsp;s</span><p>Rentre à l’abri, vite !</p></div><div class="case" style="border-color:#f08a1d" data-phase="Éruption">Éruption<span>≈&nbsp;2&nbsp;s</span><p>La vague arrive dans quelques secondes.</p></div><div class="case" style="border-color:#e0381c" data-phase="Vague de feu">Vague de feu<span>10&nbsp;s</span><p>Reste dans ton abri.</p></div><div class="case" style="border-color:#c4471a" data-phase="Chaleur extrême">Chaleur extrême<span>20&nbsp;s</span><p>Reste à couvert.</p></div><div class="case" style="border-color:#9a4520" data-phase="Brûlure">Brûlure<span>30&nbsp;s</span><p>Le sol brûle encore : attends.</p></div><div class="case" style="border-color:#4d7f8c" data-phase="Refroidissement">Refroidissement<span>30&nbsp;s</span><p>La chaleur retombe : prépare ta sortie.</p></div><div class="case" style="border-color:#7a6a5a" data-phase="Planète brûlée">Planète brûlée<span>10&nbsp;min</span><p>Tu peux sortir : sol nu, c’est le moment des grottes et de l’Ignitium.</p></div><div class="case" style="border-color:#5f8a45" data-phase="Repousse">Repousse<span>2&nbsp;min&nbsp;15&nbsp;s</span><p>La nature revient.</p></div><div class="case" style="border-color:#3f9a5a" data-phase="Calme">Calme<span>40&nbsp;min</span><p>Sans danger : explore et construis.</p></div></div>
+<p class="note">Cycle entier : environ 55&nbsp;min 45&nbsp;s, de l’alerte à l’alerte suivante. Durées mesurées par la communauté, réglage Normal, <span class="etq">selon des joueurs</span>. Le studio n’a publié aucun chiffre. Pour Rare et Souvent, utilise « Mesurer mon cycle ».</p></div></section>
+<div class="detail"><section class="cadre"><div class="fond"><h2>Bon à savoir</h2><ul><li>Ce minuteur ne lit pas ton jeu. Cale-le une fois, il compte ensuite tout seul.</li><li>Si tu mets le jeu en pause, appuie sur Pause ici aussi.</li><li><b>Mesurer mon cycle :</b> appuie quand une vague de feu frappe, puis à la vague suivante. Le minuteur apprend la vraie durée de ta partie, même en Rare ou en Souvent.</li><li>Tout reste dans ton navigateur : pas de cookie, pas de compte, rien n’est envoyé. Le lien d’équipe ne contient que l’heure de la prochaine alerte et la durée du cycle.</li></ul></div></section>
+<section class="cadre"><div class="fond"><h2>Un minuteur exact, dans le jeu ?</h2><p>Des mods pour PC (par exemple « RuptureTimer ») affichent le vrai minuteur dans le jeu. C’est une simple information : ce site ne conseille pas de les installer.</p><p><a class="puce" style="margin-top:10px" href="guide-03.html">Le guide « La Rupture »</a></p></div></section></div></div>
+</main>
+<footer class="pied"><div class="large"><span>Site de fan, non officiel, sans lien avec Creepy Jar</span>
+<span class="aussi"><a href="a-propos.html#contact" data-signaler>Nous contacter</a> · Aussi par Hitmano : <a href="https://guide.defilade.xperium.be/">Defilade</a> · <a href="https://guide.manorlords.xperium.be/">Manor Lords</a></span>
+<span>Guides par Hitmano</span></div></footer>
+<script src="minuteur.js?v=7afb5cf6" defer></script>
+<script src="copilote-donnees.js?v=084b1349" defer></script>
+<script src="copilote.js?v=a2a88543" defer></script>
+<script src="site.js?v=2d09ce10" defer></script>
+<script src="anime.js?v=d604b718" defer></script>
+<script src="signaler.js?v=fae62562" defer></script>
+<script src="compteur.js?v=d6bee278" defer></script>
 </body>
 </html>

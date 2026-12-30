@@ -4,94 +4,62 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guides StarRupture en français · site de fans</title>
-<meta name="description" content="Des guides gratuits et illustrés pour StarRupture, en français : survivre sur Arcadia-7, bâtir sa base, tenir face à la Rupture. Site de fans, non officiel.">
-<link rel="stylesheet" href="commun.css">
-<link rel="stylesheet" href="style-a.css">
-<link rel="stylesheet" href="guides-v3.css?v=1">
-<link rel="icon" type="image/png" href="images/embleme.png">
+<meta name="description" content="Des guides gratuits et illustrés pour StarRupture, en français : survivre sur Arcadia-7, bâtir sa base, tenir face à la Rupture. Site de fans, non officiel.">
+<meta name="author" content="Hitmano">
+<meta name="theme-color" content="#131110">
+<link rel="stylesheet" href="signaler.css?v=5126c9a5">
+<link rel="stylesheet" href="site.css?v=5aec6a48">
+<link rel="icon" type="image/png" sizes="96x96" href="images/icone-96.png">
 <link rel="canonical" href="https://guide.starrupture.xperium.be/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Guides StarRupture">
 <meta property="og:title" content="Guides StarRupture en français · site de fans">
-<meta property="og:description" content="Des guides gratuits et illustrés pour StarRupture, en français : survivre sur Arcadia-7, bâtir sa base, tenir face à la Rupture. Site de fans, non officiel.">
+<meta property="og:description" content="Des guides gratuits et illustrés pour StarRupture, en français : survivre sur Arcadia-7, bâtir sa base, tenir face à la Rupture. Site de fans, non officiel.">
 <meta property="og:url" content="https://guide.starrupture.xperium.be/">
 <meta property="og:image" content="https://guide.starrupture.xperium.be/images/partage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Guides StarRupture en français, par Hitmano">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="signaler.css?v=5cd4c4aa">
+<script>if(/^#(copilote$|panne=|je=|veux=)/.test(location.hash))location.replace("minuteur.html"+(location.hash==="#copilote"?"#ma-base":location.hash))</script>
 </head>
-<body class="style-a" data-nom="Accueil">
-
-<header class="tete">
-  <a class="marque" href="index.html"><img class="emb-img" src="images/embleme.png" alt="Emblème des Guides StarRupture : une étoile fendue au-dessus d'une petite base" width="52" height="52"><span class="marque-nom">Guides <b>StarRupture</b></span></a>
-  <nav class="menu"><a href="index.html" aria-current="page">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a><a class="bt-contact" href="a-propos.html#contact" data-signaler>Nous contacter</a></nav>
-</header>
-
-<section class="hero">
-  <figure class="hero-img hero-photo"><img src="images/accueil.jpg" alt="La planète Arcadia-7 sous la Rupture : l'étoile déchirée embrase le ciel au-dessus d'une base au pied d'une falaise" width="1914" height="822"></figure>
-  <div class="braises" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="hero-txt">
-    <p class="sur">Guides de joueur en français · gratuits</p>
-    <h1>StarRupture</h1>
-    <p class="chapo">Survivre sur Arcadia-7, bâtir sa base, tenir quand l'étoile se déchire. Des guides clairs et illustrés, en PDF.</p>
-    <p class="boutons"><a class="bt bt-plein" href="#copilote">Là, ma base… ↓</a><a class="bt bt-vide" href="guides.html">Voir les guides</a></p>
-    <p class="petit">Gratuit · Sans compte · Sans publicité · Version du jeu : Update 3</p>
-    <div class="hero-minuteur" id="bandeau-minuteur" role="group" aria-label="Minuteur de Rupture">
-      <span class="alerte-titre">Prochaine Rupture</span><span class="alerte-chrono">--:--</span>
-      <span class="alerte-txt"><b>Pas réglé</b> · à régler selon ta partie</span>
-      <a class="bt bt-plein bt-minuteur" href="minuteur.html">Régler mon minuteur</a>
-      <span class="hm-barre" aria-hidden="true"><i></i><i></i><i></i></span>
-    </div>
-  </div>
-</section>
-
-
-
-
-
-<section class="bloc copilote" id="copilote" aria-labelledby="copilote-titre">
-  <p class="copilote-sur">Le copilote de survie</p>
-  <h2 id="copilote-titre">Là, ma base…</h2>
-  <p class="copilote-chapo">Pas de menu à fouiller : dis ce qui t'arrive, en un clic. Tu reçois <b>3 gestes à faire maintenant</b>, puis le guide pour comprendre.</p>
-  <div class="pannes" id="pannes" role="group" aria-label="Ce qui arrive à ta base"></div>
-  <p class="phrase" id="phrase"><span class="phrase-ou">Ou dis où tu en es :</span> Je suis <span class="trou" data-cle="je"></span> et je veux <span class="trou" data-cle="veux"></span>.</p>
-  <div class="remede" id="remede" aria-live="polite"><noscript><p>Le copilote a besoin de JavaScript. Sans lui : <a href="guides.html">les guides</a> et <a href="minuteur.html">le minuteur</a>.</p></noscript></div>
-</section>
-
-<section class="bloc commencer">
-  <h2>Par où commencer ? <span class="etq">selon des joueurs</span></h2><p class="lien-bloc"><a href="commencer.html">Les 6 étapes en détail</a></p>
-  <ol class="etapes"><li><span class="num">1</span><h3>Arriver sur Arcadia-7</h3><p>Ce qu'il faut savoir avant de lancer la partie.</p></li><li><span class="num">2</span><h3>Poser sa première base</h3><p>Le bon endroit, les premiers bâtiments.</p></li><li><span class="num">3</span><h3>Survivre à la première Rupture</h3><p>Le moment qui surprend tout le monde.</p></li><li><span class="num">4</span><h3>Lancer la production</h3><p>Passer de la survie à l'usine.</p></li></ol>
-</section>
-
-<section class="bloc guides">
-  <h2>Les guides</h2>
-  <div class="grille"><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-01.jpg?v=20261230a" alt="Illustration du guide « Bien démarrer »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Débuter</p><h3><a href="guide-01.html">Bien démarrer</a></h3><p>Tout nouveau joueur, et ceux qui reprennent le jeu.</p><p class="etat">24 pages · PDF · Update 3 · refait le 30/12/2026</p><a class="lire" href="guide-01.html">Lire le guide 1</a></div></article><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-07.jpg?v=20261230a" alt="Illustration du guide « Les rails »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Usine</p><h3><a href="guide-07.html">Les rails</a></h3><p>Tous ceux qui commencent à automatiser.</p><p class="etat">20 pages · PDF · Update 3 · refait le 30/12/2026</p><a class="lire" href="guide-07.html">Lire le guide 7</a></div></article><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-17.jpg?v=20261229a" alt="Illustration du guide « Jouer à plusieurs »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Coop</p><h3><a href="guide-17.html">Jouer à plusieurs</a></h3><p>Ceux qui jouent avec des amis.</p><p class="etat">14 pages · PDF · Update 3 · refait le 29/12/2026</p><a class="lire" href="guide-17.html">Lire le guide 17</a></div></article><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-13.jpg?v=20261230a" alt="Illustration du guide « Explorer »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Exploration</p><h3><a href="guide-13.html">Explorer</a></h3><p>Ceux qui partent loin de leur base.</p><p class="etat">15 pages · PDF · Update 3 · refait le 30/12/2026</p><a class="lire" href="guide-13.html">Lire le guide 13</a></div></article><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-06.jpg?v=20261229a" alt="Illustration du guide « Le Base Core »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Base</p><h3><a href="guide-06.html">Le Base Core</a></h3><p>Les joueurs dont la base surchauffe.</p><p class="etat">13 pages · PDF · Update 3 · refait le 29/12/2026</p><a class="lire" href="guide-06.html">Lire le guide 6</a></div></article><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-08.jpg?v=20261229a" alt="Illustration du guide « Les corporations »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Progression</p><h3><a href="guide-08.html">Les corporations</a></h3><p>Les joueurs perdus dans la progression.</p><p class="etat">17 pages · PDF · Update 3 · refait le 29/12/2026</p><a class="lire" href="guide-08.html">Lire le guide 8</a></div></article><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-02.jpg?v=20261230a" alt="Illustration du guide « Je reviens au jeu »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Nouveautés</p><h3><a href="guide-02.html">Je reviens au jeu</a></h3><p>Ceux qui reviennent après une pause, ou qui lisent de vieux guides.</p><p class="etat">12 pages · PDF · Update 3 · refait le 30/12/2026</p><a class="lire" href="guide-02.html">Lire le guide 2</a></div></article><article class="carte"><figure class="img-vraie carte-img"><img src="images/guides/guide-03.jpg?v=20261229a" alt="Illustration du guide « La Rupture »" width="1402" height="789" loading="lazy" decoding="async"></figure><div class="carte-txt"><p class="fam">Survie</p><h3><a href="guide-03.html">La Rupture</a></h3><p>Les débutants, et les joueurs qui perdent leur base.</p><p class="etat">14 pages · PDF · Update 3 · refait le 29/12/2026</p><a class="lire" href="guide-03.html">Lire le guide 3</a></div></article></div>
-</section>
-
-<section class="bloc neuf">
-  <h2>Quoi de neuf</h2>
-  <ul class="fil">
-    <li><time>30/12/2026</time><b>Huit guides corrigés</b> : quelques phrases plus justes (touches, corporations, sauvegarde, rails) et des tableaux remis en ordre dans les guides <a href="guide-01.html">1</a>, <a href="guide-02.html">2</a>, <a href="guide-07.html">7</a>, <a href="guide-09.html">9</a>, <a href="guide-11.html">11</a>, <a href="guide-12.html">12</a>, <a href="guide-13.html">13</a> et <a href="guide-20.html">20</a>. <a href="guides.html">Voir les guides</a></li>
-    <li><time>29/12/2026</time><b>Les 20 guides refaits</b> : plus clairs, avec des schémas, et dans chacun une page à garder à côté de l’écran. <a href="guides.html">Voir les guides</a></li>
-    <li><time>28/12/2026</time><b>Trois guides refaits</b> : <a href="guide-01.html">Bien démarrer</a>, <a href="guide-04.html">Le clavier et les touches</a> et <a href="guide-16.html">Ton personnage</a>, plus clairs, avec des schémas et une page à garder à côté de l’écran.</li>
-    <li><time>11/12/2026</time><b>Les 20 guides</b> sont en ligne, en PDF. <a href="guides.html">Voir les guides</a></li>
-    <li><time>09/12/2026</time><b>Le site ouvre</b>, avec le minuteur et le copilote de survie.</li>
-    <li><time>19/11/2026</time><b>Update 3 « Custom Game »</b> : ce qui change pour nos guides.</li>
-  </ul>
-</section>
-
-<footer class="pied">
-  <p>Site de fans, non officiel. StarRupture est un jeu du studio Creepy Jar. Captures du jeu dans les guides : © Creepy Jar S.A. <a href="a-propos.html">À propos du site</a></p>
-  <p class="petit">Aussi par Hitmano : <a href="https://guide.defilade.xperium.be/">Defilade</a> · <a href="https://guide.manorlords.xperium.be/">Manor Lords</a></p>
-</footer>
-<script src="minuteur.js" defer></script>
-<script src="copilote-donnees.js?v=520f7066" defer></script>
-<script src="copilote.js?v=f8aae397" defer></script>
-<script src="anime.js" defer></script>
-<script src="signaler.js?v=a97a417c" defer></script>
-<script src="compteur.js" defer></script>
+<body class="style-a accueil" data-nom="Accueil">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete"><div class="large">
+  <a class="marque" href="index.html"><img src="images/logo-starrupture.png" alt="Guides StarRupture, accueil" width="466" height="52"></a>
+  <nav class="menu" aria-label="Menu du site"><a href="index.html" aria-current="page"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><path class="p" d="M50 12L6 50h13v38h23V64h16v24h23V50h13z"/></svg>Accueil</a><a href="guides.html">Les guides</a><a href="fiches.html">Les fiches</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a></nav>
+</div></header>
+<main id="contenu">
+<section class="hero"><img src="images/accueil/grande-image.jpg" alt="" width="1920" height="640" class="i-grande-image" fetchpriority="high"><span class="ill">Illustration</span><div class="large">
+  <p class="sur">Guides de joueur en français</p><h1>StarRupture</h1>
+  <p class="chapo">Survis, bâtis ta base, tiens quand l’étoile se déchire.</p>
+  <a class="btn" href="guides.html">Voir les guides <svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><path d="M22 18l30 32-30 32M52 18l30 32-30 32"/></svg></a>
+  <p class="petit">Gratuit · Sans compte · Sans publicité · Version du jeu : Update&nbsp;3</p></div></section>
+<div class="large">
+<div class="acc outils">
+  <section class="cadre prochaine" id="bandeau-minuteur" aria-label="Minuteur de Rupture"><div class="fond"><svg class="s" viewBox="0 0 100 100" width="40" height="40" aria-hidden="true"><circle cx="50" cy="58" r="32"/><path d="M50 58V40M40 10h20M50 10v16M76 32l8-8"/></svg><h2>Prochaine Rupture</h2><span class="alerte-chrono">--:--</span><span class="barre4" aria-hidden="true"><i></i><b></b></span><span class="alerte-txt"></span><a class="btn bt-minuteur" href="minuteur.html">Régler mon minuteur</a></div></section>
+  <div class="cadre"><a class="fond" href="minuteur.html#ma-base"><svg class="s" viewBox="0 0 100 100" width="48" height="48" aria-hidden="true"><path d="M10 62a40 34 0 0 1 80 0M8 90h84M28 90V76l22-14 22 14v14M42 90V80h16v10"/><path d="M50 6v10M30 10l5 9M70 10l-5 9M12 24l10 5M88 24l-10 5"/></svg><span><h2>Là, ma base…</h2><p>Le copilote de survie te dit quoi faire.</p></span></a></div>
+  <div class="cadre"><a class="fond" href="compagnon.html"><svg class="s" viewBox="0 0 100 100" width="44" height="44" aria-hidden="true"><circle cx="50" cy="50" r="13"/><path d="M43 12h14l2 11 10-5 10 10-6 10 15 5v14l-11 2 5 10-10 10-10-6-5 15H43l-2-11-10 5-10-10 6-10-15-5V43l11-2-5-10 10-10 10 6z"/></svg><span><h2>Compagnon</h2><p>Une petite fenêtre à côté de ta partie.</p></span></a></div>
+</div>
+<div class="acc trois-acc">
+  <a class="cadre carte-acc grande" href="guide-03.html"><div class="fond"><img src="images/accueil/rupture.jpg" alt="" width="1200" height="800" class="i-rupture" loading="lazy" decoding="async"><span class="ill">Illustration</span><span class="v"></span><div><h2>La Rupture expliquée</h2><p>L’alerte, l’abri, l’après</p></div><span class="chev" aria-hidden="true"><svg class="s" viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><path d="M34 16l34 34-34 34"/></svg></span></div></a>
+  <div class="duo"><a class="cadre carte-acc" href="guide-06.html"><div class="fond"><img src="images/accueil/base-core.jpg" alt="" width="1440" height="480" class="i-base-core" loading="lazy" decoding="async"><span class="ill">Illustration</span><span class="v"></span><div><h2>Le Base Core</h2><p>Chaleur et plusieurs bases</p></div><span class="chev" aria-hidden="true"><svg class="s" viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><path d="M34 16l34 34-34 34"/></svg></span></div></a>
+  <a class="cadre carte-acc" href="guide-07.html"><div class="fond"><img src="images/accueil/rails.jpg" alt="" width="1440" height="480" class="i-rails" loading="lazy" decoding="async"><span class="ill">Illustration</span><span class="v"></span><div><h2>Les rails sans prise de tête</h2><p>Automatiser proprement</p></div><span class="chev" aria-hidden="true"><svg class="s" viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><path d="M34 16l34 34-34 34"/></svg></span></div></a></div>
+  <section class="cadre demarrer"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><path d="M40 62L28 50c10-22 30-38 58-40-2 28-18 48-40 58z"/><circle cx="62" cy="34" r="8"/><path d="M30 48l-16 2-6 14 20 0M52 72l-2 16-14 6 0-20M24 70L10 90M32 76L24 90"/></svg>Bien démarrer</h2><ol><li><a href="commencer.html#etape-1"><b>01</b>Avant de lancer la partie</a></li><li><a href="commencer.html#etape-2"><b>02</b>Les premières minutes</a></li><li><a href="commencer.html#etape-3"><b>03</b>Poser sa première base</a></li><li><a href="commencer.html#etape-4"><b>04</b>Survivre à la Rupture</a></li><li><a href="commencer.html#etape-5"><b>05</b>Lancer l’usine</a></li><li><a href="commencer.html#etape-6"><b>06</b>Monter les corporations</a></li></ol><a class="btn" href="commencer.html">Les 6 étapes en détail <svg class="s" viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><path d="M22 18l30 32-30 32M52 18l30 32-30 32"/></svg></a></div></section>
+</div>
+<div class="acc bas-acc">
+  <section class="cadre"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="44" height="44" aria-hidden="true"><path d="M50 34L28 90M50 34l22 56M36 70h28M42 54h16"/><circle cx="50" cy="28" r="6"/><path d="M34 42a20 20 0 0 1 0-28M66 42a20 20 0 0 0 0-28M22 52a36 36 0 0 1 0-48M78 52a36 36 0 0 0 0-48"/></svg><span>Quoi<br>de neuf</span></h2><ul class="liste-acc"><li><a href="quoi-de-neuf.html#m-2026-12-09"><time datetime="2026-12-09">9 décembre 2026</time>Correctif 0.4.1 : les serveurs dédiés sont de retour.</a></li><li><a href="quoi-de-neuf.html#m-2026-11-19"><time datetime="2026-11-19">19 novembre 2026</time>Update 3 : la partie personnalisée arrive.</a></li><li><a href="quoi-de-neuf.html#m-2026-09-02"><time datetime="2026-09-02">2 septembre 2026</time>Update 2 : tu peux copier un bâtiment et ses réglages.</a></li></ul></div></section>
+  <section class="cadre"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="44" height="44" aria-hidden="true"><path class="p" d="M10 38h42V16l40 34-40 34V62H10z"/></svg><span>Accès<br>rapide</span></h2><ul class="liste-acc rapide"><li><a href="guide-04.html"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><rect x="6" y="26" width="88" height="50" rx="8"/><path d="M20 40h4M38 40h4M56 40h4M74 40h4M20 52h4M38 52h4M56 52h4M74 52h4M30 64h40"/></svg>Le clavier et les touches</a></li><li><a href="guide-17.html"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><circle cx="50" cy="32" r="13"/><path d="M28 80c0-30 44-30 44 0"/><circle cx="18" cy="42" r="8"/><circle cx="82" cy="42" r="8"/><path d="M4 74c0-18 14-22 22-18M96 74c0-18-14-22-22-18"/></svg>Jouer à plusieurs</a></li><li><a href="guide-08.html"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><path d="M50 10l40 20-40 20-40-20zM10 50l40 20 40-20M10 70l40 20 40-20"/></svg>Les corporations</a></li><li><a href="guide-13.html"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><circle cx="50" cy="50" r="40"/><path d="M68 32L56 56 32 68l12-24z"/></svg>Explorer</a></li><li><a href="quoi-de-neuf.html"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><path d="M50 8c4 20 28 28 28 54a28 28 0 0 1-56 0c0-14 8-22 14-28 0 10 4 14 10 16 4-14-2-28 4-42z"/></svg>Quoi de neuf depuis janvier ?</a></li></ul></div></section>
+</div></div>
+</main>
+<footer class="pied"><div class="large"><span>Site de fan, non officiel, sans lien avec Creepy Jar</span>
+<span class="aussi"><a href="a-propos.html#contact" data-signaler>Nous contacter</a> · Aussi par Hitmano : <a href="https://guide.defilade.xperium.be/">Defilade</a> · <a href="https://guide.manorlords.xperium.be/">Manor Lords</a></span>
+<span>Guides par Hitmano</span></div></footer>
+<script src="minuteur.js?v=7afb5cf6" defer></script>
+<script src="site.js?v=2d09ce10" defer></script>
+<script src="anime.js?v=d604b718" defer></script>
+<script src="signaler.js?v=fae62562" defer></script>
+<script src="compteur.js?v=d6bee278" defer></script>
 </body>
 </html>

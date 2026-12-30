@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://guide.starrupture.xperium.be/</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/a-propos.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/commencer.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/compagnon.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/fiches.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/guide-01.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/guide-02.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/guide-03.html</loc></url>
@@ -24,7 +26,61 @@
   <url><loc>https://guide.starrupture.xperium.be/guide-19.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/guide-20.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/guides.html</loc></url>
-  <url><loc>https://guide.starrupture.xperium.be/</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-airlock.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-analyzing-station.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-assembler.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-base-core.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-basic-item-printer.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-cargo-dispatcher.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-cargo-receiver.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-chemical-generator.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-compounder.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-constructorizer.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-corporate-terminal.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-defense-tower.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-defense-turret.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-development-station.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-equipment-upgrade-station.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-fabricator.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-facturer.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-food-station.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-furnace.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-habitat.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-helium-3-extractor.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-laser-drill.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-lem-station.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-mega-press.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-multirail-3.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-multirail-5.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-multistorage.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-oil-extractor.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-orbital-cargo-launcher.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-ore-excavator.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-personal-storage.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-pressurizer.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-pyro-forge.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-rail-connector.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-rail-modulator-3.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-rail-modulator-5.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-rail-support.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-rail-v1.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-rail-v2.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-rail-v3.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-recipe-station.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-recycler.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-refinery.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-regeneration-chamber.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-roundabout-rail-connector.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-smelter.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-solar-generator-v1.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-storage-depot-v1.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-sulfur-extractor.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-teleporter.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-wind-turbine-v1.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-zipline-pole.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machine-zipline.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/machines.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/minuteur.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/quoi-de-neuf.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/recettes.html</loc></url>
 </urlset>

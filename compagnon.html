@@ -3,87 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StarRupture : le compagnon à côté de ta partie</title>
-<meta name="description" content="Une petite fenêtre posée au-dessus de StarRupture : le temps avant la Rupture et l’étape du moment, en gros caractères. Tout reste dans ton navigateur.">
-<link rel="stylesheet" href="commun.css">
-<link rel="stylesheet" href="style-a.css">
-<link rel="stylesheet" href="guides-v3.css?v=1">
-<link rel="icon" type="image/png" href="images/embleme.png">
+<title>StarRupture : le compagnon à côté de ta partie</title>
+<meta name="description" content="Une petite fenêtre posée au-dessus de StarRupture : le temps avant la Rupture et l’étape du moment, en gros. Tout reste dans ton navigateur.">
+<meta name="author" content="Hitmano">
+<meta name="theme-color" content="#131110">
+<link rel="stylesheet" href="signaler.css?v=5126c9a5">
+<link rel="stylesheet" href="site.css?v=5aec6a48">
+<link rel="icon" type="image/png" sizes="96x96" href="images/icone-96.png">
 <link rel="canonical" href="https://guide.starrupture.xperium.be/compagnon.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Guides StarRupture">
-<meta property="og:title" content="StarRupture : le compagnon à côté de ta partie">
-<meta property="og:description" content="Une petite fenêtre posée au-dessus de StarRupture : le temps avant la Rupture et l’étape du moment, en gros caractères. Tout reste dans ton navigateur.">
+<meta property="og:title" content="StarRupture : le compagnon à côté de ta partie">
+<meta property="og:description" content="Une petite fenêtre posée au-dessus de StarRupture : le temps avant la Rupture et l’étape du moment, en gros. Tout reste dans ton navigateur.">
 <meta property="og:url" content="https://guide.starrupture.xperium.be/compagnon.html">
 <meta property="og:image" content="https://guide.starrupture.xperium.be/images/partage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Guides StarRupture en français, par Hitmano">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="signaler.css?v=5cd4c4aa">
 </head>
 <body class="style-a" data-nom="Compagnon de partie">
-
-<header class="tete">
-  <a class="marque" href="index.html"><img class="emb-img" src="images/embleme.png" alt="Emblème des Guides StarRupture : une étoile fendue au-dessus d'une petite base" width="52" height="52"><span class="marque-nom">Guides <b>StarRupture</b></span></a>
-  <nav class="menu"><a href="index.html">Accueil</a><a href="guides.html">Les guides</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html" aria-current="page">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a><a class="bt-contact" href="a-propos.html#contact" data-signaler>Nous contacter</a></nav>
-</header>
-
-<section class="tete-page">
-  <p class="sur">Guides StarRupture · Compagnon de partie</p>
-  <h1 class="titre-page">Compagnon de partie</h1>
-  <p class="chapo">Le site qui joue avec toi : le temps avant la Rupture et l'étape du moment, en gros, dans une petite fenêtre posée au-dessus du jeu. Barre d'espace pour avancer.</p>
-  <p class="version">Valable pour : Update 3 (19/11/2026)</p>
-</section>
-
-<section class="bloc compagnon-page">
-  <p class="honnete">Ce compagnon ne lit pas ton jeu. Il reprend le minuteur que tu as calé sur ta partie, et les gestes que tu as choisis. Rien n'est envoyé : tout reste dans ton navigateur.</p>
-  <div class="cp-mise">
-    <div id="cp-place">
-      <div id="compagnon" class="compagnon" aria-label="Compagnon de partie">
-        <div class="cp-minuteur" id="cp-minuteur">
-          <span class="cp-titre">Prochaine Rupture</span>
-          <span class="cp-chiffre vide" id="cp-chiffre">--:--</span>
-          <span class="cp-phase" id="cp-phase" hidden></span>
-          <p class="cp-conseil" id="cp-conseil">Pas réglé · à régler selon ta partie</p>
-          <p class="cp-caler" id="cp-caler"><button type="button" class="bt bt-plein bt-petit" id="cp-vague">La vague vient de frapper</button> <a href="minuteur.html">Régler en détail</a></p>
-        </div>
-        <div class="cp-recette" id="cp-recette">
-          <p class="cp-titre"><span id="cp-quoi">Mode recette</span> <span class="etq" id="cp-ex" hidden>selon des joueurs</span></p>
-          <p class="cp-num" id="cp-num"></p>
-          <p class="cp-action" id="cp-action" aria-live="polite"></p>
-          <ol class="cp-points" id="cp-points" aria-hidden="true"></ol>
-          <p class="cp-nav"><button type="button" class="bt bt-vide bt-petit" id="cp-avant">← Avant</button><button type="button" class="bt bt-plein bt-petit" id="cp-suivant">Suivant →</button></p>
-          <p class="cp-aide">Espace ou → : étape suivante · ← : revenir</p>
-        </div>
-        <p class="cp-bas"><button type="button" class="bt bt-vide bt-petit" id="cp-voix" aria-pressed="false">Voix : coupée</button></p>
-      </div>
-    </div>
-    <div class="cp-reglages">
-      <h2>Le préparer</h2>
-      <label class="cp-label" for="cp-choix">Les gestes à suivre</label>
-      <select id="cp-choix"></select>
-      <p class="cp-note">Les mêmes cartes que « Là, ma base… » sur l'accueil. Celles marquées <span class="etq">selon des joueurs</span> viennent de guides et d'avis de joueurs : le studio ne l'a pas écrit.</p>
-      <h2>Le poser au-dessus du jeu</h2>
-      <p><button type="button" class="bt bt-plein" id="cp-epingler">Épingler par-dessus le jeu</button></p>
-      <p class="cp-note" id="cp-etat">Mets le jeu en « fenêtre sans bordure », puis place la petite fenêtre dans un coin. En plein écran exclusif, le jeu la cache : active alors la voix.</p>
-      <h2>La voix</h2>
-      <p class="cp-note">Coupée au départ. Active, elle annonce l'alerte 2 minutes avant, puis chaque phase de la Rupture, avec une voix française de l'ordinateur. Rien ne sort sur Internet.</p>
-    </div>
-  </div>
-  <figure class="img-vraie cp-img" style="aspect-ratio:1672/941"><img src="images/compagnon-ecran.jpg" alt="Le compagnon posé dans un coin de l'écran de jeu (illustration)" width="1672" height="941" loading="lazy" decoding="async"></figure>
-</section>
-
-<footer class="pied">
-  <p>Site de fans, non officiel. StarRupture est un jeu du studio Creepy Jar. Captures du jeu dans les guides : © Creepy Jar S.A. <a href="a-propos.html">À propos du site</a></p>
-  <p class="petit">Aussi par Hitmano : <a href="https://guide.defilade.xperium.be/">Defilade</a> · <a href="https://guide.manorlords.xperium.be/">Manor Lords</a></p>
-</footer>
-<script src="minuteur.js" defer></script>
-<script src="copilote-donnees.js?v=520f7066" defer></script>
-<script src="compagnon.js?v=97c6e826" defer></script>
-<script src="anime.js" defer></script>
-<script src="signaler.js?v=a97a417c" defer></script>
-<script src="compteur.js" defer></script>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete"><div class="large">
+  <a class="marque" href="index.html"><img src="images/logo-starrupture.png" alt="Guides StarRupture, accueil" width="466" height="52"></a>
+  <nav class="menu" aria-label="Menu du site"><a href="index.html"><svg class="s" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><path class="p" d="M50 12L6 50h13v38h23V64h16v24h23V50h13z"/></svg>Accueil</a><a href="guides.html">Les guides</a><a href="fiches.html">Les fiches</a><a href="commencer.html">Par où commencer</a><a href="minuteur.html">Minuteur</a><a href="compagnon.html" aria-current="page">Compagnon</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="a-propos.html">À propos</a></nav>
+</div></header>
+<main id="contenu">
+<div class="large"><div class="titre"><h1>Compagnon de partie</h1><p>Le site qui joue avec toi.</p></div>
+<div class="deux-c"><div class="cadre jeu"><div class="fond"><img src="images/chapitres/g01-petite-base.jpg" alt="" width="1120" height="746" class="vue-jeu" fetchpriority="high"><span class="ill">Illustration</span>
+<div id="cp-place"><div id="compagnon" class="compagnon" role="group" aria-label="Compagnon de partie">
+<div class="cp-minuteur" id="cp-minuteur"><span class="cp-titre">Prochaine Rupture</span><span class="cp-chiffre vide" id="cp-chiffre">--:--</span><span class="cp-phase" id="cp-phase" hidden></span><p class="cp-conseil" id="cp-conseil">Pas réglé · à régler selon ta partie</p><p class="cp-caler" id="cp-caler"><button type="button" class="bt-plein" id="cp-vague">La vague vient de frapper</button> <a class="bt-petit" href="minuteur.html">Régler en détail</a></p></div>
+<div class="cp-recette" id="cp-recette"><p class="cp-titre"><span id="cp-quoi">Ma base…</span> <span class="etq" id="cp-ex" hidden>selon des joueurs</span></p><p class="cp-num" id="cp-num"></p><p class="cp-action" id="cp-action" aria-live="polite"></p><ol class="cp-points" id="cp-points" aria-hidden="true"></ol><p class="cp-nav"><button type="button" class="bt-petit" id="cp-avant">← Avant</button><button type="button" class="bt-petit bt-plein" id="cp-suivant">Suivant →</button></p></div>
+<p class="cp-aide">Espace ou → : étape suivante · ← : revenir</p>
+<p class="cp-tete"><span>Compagnon de partie</span><button type="button" class="bt-petit" id="cp-voix" aria-pressed="false">Voix : coupée</button></p>
+</div></div></div></div>
+<div class="pile-c"><section class="cadre"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="32" height="32" aria-hidden="true"><path d="M10 82V54a22 22 0 0 1 22-22h36a22 22 0 0 1 22 22v28z"/><path d="M40 82V62a10 10 0 0 1 20 0v20"/><path d="M22 58h8M70 58h8"/></svg>Le préparer</h2><label for="cp-choix">Les gestes à suivre :</label><select id="cp-choix"></select><p>Les mêmes cartes que <a href="minuteur.html#ma-base">« Là, ma base… »</a>.</p><p>Celles marquées <span class="etq">selon des joueurs</span> viennent de guides et d’avis de joueurs : le studio ne l’a pas écrit.</p></div></section>
+<section class="cadre"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="30" height="30" aria-hidden="true"><path d="M62 10l28 28-12 4-14 20-2 18-44-44 18-2 20-14zM40 60L12 88"/></svg>Le poser au-dessus du jeu</h2><button type="button" class="btn" id="cp-epingler">Épingler par-dessus le jeu</button><p id="cp-etat">Mets le jeu en « fenêtre sans bordure », puis place la petite fenêtre dans un coin. En plein écran exclusif, le jeu la cache : active alors la voix.</p></div></section>
+<section class="cadre"><div class="fond"><h2><svg class="s" viewBox="0 0 100 100" width="32" height="32" aria-hidden="true"><path d="M12 38v24h18l26 22V16L30 38zM70 36q12 14 0 28M82 24q22 26 0 52"/></svg>La voix</h2><p>Coupée au départ. Une fois activée, elle annonce l’alerte 2 minutes avant, puis chaque phase de la Rupture, avec une voix française de l’ordinateur.</p><p>Rien ne sort sur Internet.</p></div></section></div></div>
+<p class="bas-c">Ce compagnon ne lit pas ton jeu. Il reprend le minuteur que tu as calé sur ta partie. Rien n’est envoyé : tout reste dans ton navigateur.</p></div>
+</main>
+<footer class="pied"><div class="large"><span>Site de fan, non officiel, sans lien avec Creepy Jar</span>
+<span class="aussi"><a href="a-propos.html#contact" data-signaler>Nous contacter</a> · Aussi par Hitmano : <a href="https://guide.defilade.xperium.be/">Defilade</a> · <a href="https://guide.manorlords.xperium.be/">Manor Lords</a></span>
+<span>Guides par Hitmano</span></div></footer>
+<script src="minuteur.js?v=7afb5cf6" defer></script>
+<script src="copilote-donnees.js?v=084b1349" defer></script>
+<script src="compagnon.js?v=670e0279" defer></script>
+<script src="site.js?v=2d09ce10" defer></script>
+<script src="anime.js?v=d604b718" defer></script>
+<script src="signaler.js?v=fae62562" defer></script>
+<script src="compteur.js?v=d6bee278" defer></script>
 </body>
 </html>

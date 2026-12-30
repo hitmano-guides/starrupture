@@ -2,13 +2,13 @@
   "use strict";
 
   var PHASES = [
-    ["Alerte", 118, "Rentre à l'abri, vite !", "danger"],
+    ["Alerte", 118, "Rentre à l’abri, vite !", "danger"],
     ["Éruption", 2, "La vague arrive dans quelques secondes.", "danger"],
     ["Vague de feu", 10, "Reste dans ton abri.", "danger"],
     ["Chaleur extrême", 20, "Reste à couvert.", "danger"],
     ["Brûlure", 30, "Le sol brûle encore : attends.", "attention"],
     ["Refroidissement", 30, "La chaleur retombe : prépare ta sortie.", "attention"],
-    ["Planète brûlée", 600, "Tu peux sortir : sol nu, c'est le moment des grottes et de l'Ignitium.", "calme"],
+    ["Planète brûlée", 600, "Tu peux sortir : sol nu, c’est le moment des grottes et de l’Ignitium.", "calme"],
     ["Repousse", 135, "La nature revient.", "calme"],
     ["Calme", 2400, "Sans danger : explore et construis.", "calme"]
   ];
@@ -110,7 +110,7 @@
       dejaPrevenu = cle;
       bip();
       if (R.notif && window.Notification && Notification.permission === "granted") {
-        try { new Notification("Minuteur de Rupture", { body: "Plus que " + R.prevenir + " min avant l'alerte." }); } catch (e) {}
+        try { new Notification("Minuteur de Rupture", { body: "Plus que " + R.prevenir + " min avant l’alerte." }); } catch (e) {}
       }
     }
     if (!R.pause && s.avantAlerte <= seuil) document.title = "⚠ " + mmss(s.avantAlerte) + " avant la Rupture";
@@ -138,7 +138,7 @@
       phase.textContent = "Pas réglé";
       phase.className = "m-phase";
       conseil.textContent = R.freq !== "normal" && !R.mesure
-        ? "Pour « " + (R.freq === "rare" ? "Rare" : "Souvent") + " », on n'a pas encore de durées : utilise « Mesurer mon cycle »."
+        ? "Pour « " + (R.freq === "rare" ? "Rare" : "Souvent") + " », on n’a pas encore de durées : utilise « Mesurer mon cycle »."
         : "Choisis une des trois façons ci-dessous : 10 secondes suffisent.";
       $(".curseur") && ($(".curseur").style.left = "0%");
       page.classList.remove("derniere-minute");
@@ -165,7 +165,7 @@
     if (!page) return;
     dessinerFrise();
     $("#m-vague").addEventListener("click", function () {
-      if (!cycle()) { message("Choisis d'abord la fréquence Normal, ou mesure ton cycle."); return; }
+      if (!cycle()) { message("Choisis d’abord la fréquence Normal, ou mesure ton cycle."); return; }
       regler(Date.now() - DEBUT_VAGUE * 1000); message("Calé : la vague de feu vient de frapper.");
     });
     var liste = $("#m-phases-boutons");
@@ -176,7 +176,7 @@
     }).join("");
     liste.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-debut]"); if (!b) return;
-      if (!cycle()) { message("Choisis d'abord la fréquence Normal, ou mesure ton cycle."); return; }
+      if (!cycle()) { message("Choisis d’abord la fréquence Normal, ou mesure ton cycle."); return; }
       var d = +b.getAttribute("data-debut");
       var ph = phases(), t = 0, n = b.parentNode.querySelector(".p-nom").textContent;
       for (var i = 0; i < ph.length; i++) { if (ph[i][0] === n) { d = t; break; } t += ph[i][1]; }
@@ -185,10 +185,10 @@
     $("#m-reste-form").addEventListener("submit", function (e) {
       e.preventDefault();
       var v = $("#m-reste").value.trim(), m = v.match(/^(\d{1,2})[:h ]?(\d{2})$/);
-      if (!cycle()) { message("Choisis d'abord la fréquence Normal, ou mesure ton cycle."); return; }
+      if (!cycle()) { message("Choisis d’abord la fréquence Normal, ou mesure ton cycle."); return; }
       if (!m) { message("Écris le temps comme ceci : 38:42"); return; }
       var reste = (+m[1]) * 60 + (+m[2]);
-      if (reste <= 0 || reste > cycle()) { message("Ce temps est plus long qu'un cycle entier."); return; }
+      if (reste <= 0 || reste > cycle()) { message("Ce temps est plus long qu’un cycle entier."); return; }
       regler(Date.now() - (cycle() - reste) * 1000); message("Calé : " + mmss(reste) + " avant la prochaine alerte.");
     });
     $("#m-mesurer").addEventListener("click", function () {
@@ -202,7 +202,7 @@
         if (L < 300 || L > 3 * 3600) { ecrire(R); message("Mesure refusée (" + mmss(L) + ") : il faut cliquer à deux vagues de suite."); return; }
         R.mesure = L; ecrire(R);
         regler(now - DEBUT_VAGUE * 1000);
-        message("Ton cycle dure " + mmss(L) + ". Le minuteur l'a gardé.");
+        message("Ton cycle dure " + mmss(L) + ". Le minuteur l’a gardé.");
       }
       tout();
     });
@@ -232,11 +232,11 @@
       if (!window.Notification) { message("Ce navigateur ne sait pas faire de notifications."); return; }
       Notification.requestPermission().then(function (p) {
         R.notif = p === "granted"; ecrire(R);
-        message(R.notif ? "Notification Windows activée." : "Notification refusée : le son et l'onglet préviennent quand même.");
+        message(R.notif ? "Notification Windows activée." : "Notification refusée : le son et l’onglet préviennent quand même.");
       });
     });
     $("#m-lien").addEventListener("click", function () {
-      if (!cale() || R.pause) { message("Cale (et relance) d'abord ton minuteur."); return; }
+      if (!cale() || R.pause) { message("Cale (et relance) d’abord ton minuteur."); return; }
       var s = etat(), prochaine = Math.round(Date.now() + s.avantAlerte * 1000);
       var lien = location.href.split("#")[0] + "#alerte=" + prochaine + "&cycle=" + s.total;
       var fin = function () { message("Lien copié : envoie-le à ton équipe."); };
@@ -260,7 +260,7 @@
         var debut = prochaine - c * 1000;
         while (debut > Date.now()) debut -= c * 1000;
         box.hidden = true; history.replaceState(null, "", location.pathname);
-        regler(debut); message("Minuteur de l'équipe repris.");
+        regler(debut); message("Minuteur de l’équipe repris.");
       });
     }
   }

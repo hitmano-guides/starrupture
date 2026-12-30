@@ -84,6 +84,7 @@
     ["je", "veux"].forEach(function (k) { var v = h.get(k); if (v && C.TROUS[k].some(function (o) { return o[0] === v; })) choix[k] = v; });
     document.querySelectorAll(".trou").forEach(function (t) { t.redessiner(); });
     var p = h.get("panne") && C.panne(h.get("panne"));
+    if (!p && !h.get("je") && !h.get("veux")) p = C.PANNES[0];
     if (p && !p.phrase) montrerPanne(p, false);
     else { [].forEach.call(boutons.children, function (x) { x.setAttribute("aria-pressed", "false"); }); montrerPhrase(false); }
   }

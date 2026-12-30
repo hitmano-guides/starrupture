@@ -26,7 +26,7 @@
     var pts = ""; for (var i = 0; i < n; i++) pts += '<li class="' + (i < E.etape ? "fait" : i === E.etape ? "ici" : "") + '"></li>';
     $("cp-points").innerHTML = pts;
     $("cp-avant").disabled = E.etape === 0;
-    $("cp-suivant").textContent = E.etape === n - 1 ? "C'est fait ✓" : "Suivant →";
+    $("cp-suivant").textContent = E.etape === n - 1 ? "C’est fait ✓" : "Suivant →";
   }
   function avancer(d) {
     var n = recette().gestes.length;
@@ -73,7 +73,7 @@
   function dessinerVoix() { var b = $("cp-voix"); b.setAttribute("aria-pressed", E.voix ? "true" : "false"); b.textContent = "Voix : " + (E.voix ? "active" : "coupée"); }
   $("cp-voix").addEventListener("click", function () {
     E.voix = !E.voix; garder(); dessinerVoix();
-    if (E.voix) { if (window.speechSynthesis) parler("Voix active. Je t'annoncerai la Rupture."); else $("cp-etat").textContent = "Ce navigateur ne sait pas parler : la voix ne marchera pas ici."; }
+    if (E.voix) { if (window.speechSynthesis) parler("Voix active. Je t’annoncerai la Rupture."); else $("cp-etat").textContent = "Ce navigateur ne sait pas parler : la voix ne marchera pas ici."; }
   });
 
   var peutPip = "documentPictureInPicture" in window;
