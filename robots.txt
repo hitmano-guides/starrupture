@@ -1,3 +1,8 @@
+# Les robots peuvent lire ce site.
+# Avant de publier ailleurs ce qui y a été créé : demander l'accord, mettre un lien vers le site.
+# Conditions sur le site. Contact : contact@xperium.be
+# Hitmano
+
 User-agent: *
 Allow: /
 
