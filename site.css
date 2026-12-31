@@ -438,3 +438,5 @@ body.style-a:not(.compact):not(.dans-pip){display:flex;flex-direction:column;min
 .perdu{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:10px 18px}.perdu .btn{font-size:24px;padding:10px 28px}
 @media (max-width:420px){.noms-p{grid-template-columns:minmax(0,1fr)}.noms-p li{overflow-wrap:anywhere}}
 @media (max-width:700px){.deux-c.seule .ordre{grid-template-columns:minmax(0,1fr)}}
+/* case de recette étroite : icône et marges plus petites, le mot long tient */
+.rec .g{container-type:inline-size}@container (max-width:250px){.obj{gap:8px;padding-inline:10px;font-size:18px}.obj .ic{--t:28px!important}}
