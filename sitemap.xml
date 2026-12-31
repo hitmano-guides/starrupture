@@ -2,8 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://guide.starrupture.xperium.be/</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/a-propos.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/armes.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/commencer.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/compagnon.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/corporations.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/creatures.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/energie.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/fiches.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/guide-01.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/guide-02.html</loc></url>
@@ -81,6 +85,14 @@
   <url><loc>https://guide.starrupture.xperium.be/machine-zipline.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/machines.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/minuteur.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/multijoueur.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/plans.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/plantes.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/quoi-de-neuf.html</loc></url>
   <url><loc>https://guide.starrupture.xperium.be/recettes.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/reglages.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/ressources.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/survie.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/touches.html</loc></url>
+  <url><loc>https://guide.starrupture.xperium.be/vague-de-feu.html</loc></url>
 </urlset>
